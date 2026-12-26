@@ -1,0 +1,701 @@
+_id,bathrooms,bedrooms,beds,business_travel_ready,city,host_languages,latitude,longitude,monthly_price_factor,name,neighborhood,new_listing,person_capacity,price_rate,price_rate_type,property_type,refundable,reviews_count,room_type,section_offset,star_rating,superhost,weekly_price_factor
+11824996,4.0,4,0,False,Kuta Utara,"de,en,fr,id",-8.663524994,115.1585757,0.85,Traditional charm in Umalas - 4 bdr,North Kuta,False,8,165,nightly,2,False,21,entire_home,1,5.0,True,0.95
+6094766,1.0,1,3,False,bali,,-8.510634154,115.5736153,0.8,1 BED LUXURY BALI APARTMENT  SPECTACULAR SEA VIEWS,Candidasa,False,4,44,nightly,1,False,26,entire_home,1,4.0,False,0.9
+19814358,3.0,4,4,False,Kuta,"en,fr",-8.693345238,115.1634488,0.82,Villa Flores Seminyak & Dyanapura,Seminyak,False,7,159,nightly,11,False,13,entire_home,1,4.5,False,0.9
+16420115,2.0,2,2,False,Badung ,"en,id",-8.652781017,115.1355614,0.8,Paradise Valley Villa Canggu with WiFi,Canggu,False,4,71,nightly,11,False,12,entire_home,1,4.5,False,1.0
+8228920,2.5,2,2,False,North Kuta,"en,id,nl",-8.668959369,115.1441849,0.66,"The Puri Beji Villas and B&B, Canggu 4pax+",Canggu,False,4,361,nightly,11,False,2,entire_home,1,,False,0.86
+15060914,1.0,1,1,False,,"en,fr,id",-8.678441,115.153641,1.0,PROMO bungalow 6 in AMAZING location next to BEACH,Seminyak,False,2,19,nightly,38,False,101,entire_home,1,4.5,False,1.0
+22813062,2.0,2,2,False,Ubud,"en,id",-8.534629748,115.2591916,1.0,#UBD1 10 mn driving to Central Ubud,Ubud,True,4,224,nightly,2,False,0,entire_home,1,,False,1.0
+2215046,3.5,3,3,False,Batu Lumbang,,-8.522701607,114.9906903,1.0,Beachfront Home Close to Surf,Bali,False,5,283,nightly,2,False,33,entire_home,1,5.0,True,1.0
+2038830,1.0,1,1,False,Karangasem,"en,id",-8.33443781,115.6428132,0.9,Ocean View Bungalows with AC (Double Bed) 2 pax,Amed,False,2,60,nightly,3,False,7,private_room,1,4.5,False,0.95
+9480964,8.0,1,16,False,Kuta selatan-Badung,"en,id,ja,ms",-8.783678104,115.2245709,0.64,"Nusa Dua guest house,surf camp-bali",South Kuta/Bukit Peninsula,False,2,30,nightly,3,False,0,private_room,1,,False,0.87
+1759913,3.5,3,3,False,Kuta,"de,en,id",-8.702266256,115.1717148,0.8,Villa Nyumpené Seminyak/Kuta/Legian,Legian,False,6,228,nightly,11,False,1,entire_home,1,,False,1.0
+16524111,3.5,3,3,False,Kuta Selatan,"en,id",-8.78766049,115.1432936,0.95,3BR Ocean View at AYANA Jimbaran area,Jimbaran,False,5,449,nightly,1,False,1,entire_home,1,,False,1.0
+11287075,1.0,1,1,False,Canggu ,"en,id",-8.659366591,115.1331872,0.85,Luxury Beach Villa Canggu Bali no D,Canggu,False,4,67,nightly,11,False,48,private_room,1,4.5,False,0.9
+3776115,5.0,5,7,False,Canggu,,-8.638228931,115.1335486,0.7,Luxury 5-Bedrooms Villa Nico,Canggu,False,12,330,nightly,11,False,80,entire_home,1,5.0,False,1.0
+19575465,1.0,1,1,False,Nusa Lembongan,,-8.665174167,115.4503659,0.9,Modern Bungalow with large swimming pool-Central 3,Nusa Lembongan/Nusa Ceningan,False,3,41,nightly,38,False,9,private_room,1,5.0,False,0.95
+21824415,1.0,1,1,False,Kuta Selatan,"en,id,ms",-8.778043579,115.2231434,0.95,Deluxe Courtyard @ Tijili Benoa,South Kuta/Bukit Peninsula,False,2,74,nightly,3,False,0,private_room,1,,False,0.95
+14343474,1.0,1,1,False,Canggu ,"en,es,pt",-8.6529407,115.1320371,0.9,"Full Moon Room, Villa Lua Canggu",Canggu,False,2,62,nightly,11,False,81,private_room,1,4.5,False,0.95
+4844078,1.0,1,1,False,Penida Island,"en,fr,id",-8.675162,115.559196,1.0,Backpakers Room in Nusa Garden Bungalow,Nusa Penida,False,2,10,nightly,53,False,30,private_room,1,3.5,False,1.0
+21599573,4.0,4,8,False,Seminyak,"en,fr,id,tl,zh",-8.67719875,115.1579105,1.0,Modern touch urban Villa Windu Sari - an elite haven 4BR in Seminyak,Seminyak,False,8,827,nightly,11,False,0,entire_home,1,,False,1.0
+8132027,2.0,2,2,False,Kerobokan,"en,es,fr,id",-8.664749031,115.1562198,0.8,An oasis of calm,North Kuta,False,4,155,nightly,11,False,14,entire_home,1,5.0,True,0.9
+18202089,2.0,0,1,False,South Kuta,,-8.809229594,115.1608136,1.0,Bukit Jimbaran 2 Bedrooms Villa,South Kuta/Bukit Peninsula,False,4,202,nightly,11,False,0,entire_home,1,,True,0.9
+21928555,1.0,1,2,False,Abang,,-8.361519608,115.698876,1.0,Paradise Family Bungalow - 3 persons,Amed,False,3,34,nightly,42,False,1,private_room,1,,False,1.0
+4674696,2.0,2,2,False,Lembongan island,"en,id",-8.679623968,115.4430669,1.0,"VILLA KUNDALINI, NUSA LEMBONGAN ISLAND BALI- 2 Bed",Nusa Lembongan/Nusa Ceningan,False,4,274,nightly,11,False,44,entire_home,1,5.0,True,0.9
+23846429,4.0,4,4,False,Kuta,,-8.688386274,115.1752332,1.0,PROMO Gorgeous Tropical 4BR Villa in Seminyak,Seminyak,True,8,386,nightly,11,False,0,entire_home,1,,True,1.0
+19367085,3.0,3,3,False,Kecamatan Buleleng,,-8.155905196,115.0274637,1.0,Villa 3 Bedroom with Private Pool,Lovina,False,6,142,nightly,11,False,1,private_room,1,,False,1.0
+16725247,1.0,1,1,False,Ubud,"en,id",-8.440246734,115.2654613,1.0,Padi Bali Villas #1,Bali,False,2,66,nightly,43,False,8,private_room,1,5.0,False,0.95
+15439353,7.5,7,7,False,Nusa Lembongan,,-8.678896348,115.4401711,1.0,Villa Sayang - Lembongan Luxury,Bali,False,16,1863,nightly,11,False,0,entire_home,1,,True,1.0
+10178590,2.0,1,2,False,Ubud,,-8.505882999,115.2617674,1.0,Two Badroom Sekar Jepun Hot,Ubud,False,4,187,nightly,11,False,1,private_room,1,,False,1.0
+16164639,3.0,3,3,False,Kuta,"en,id",-8.686911446,115.1636447,1.0,"Beautifully Designed 3 Bedroom Villa, Seminyak""",Seminyak,False,6,305,nightly,11,False,0,entire_home,1,,False,1.0
+18935703,1.0,1,1,False,Kecamatan Buleleng,en,-8.170441718,115.0066221,1.0,Hotel Wahyudana beach Cottages.,Lovina,False,2,26,nightly,40,False,0,private_room,1,,False,1.0
+16090301,4.0,4,6,False,Kuta Utara,,-8.683983134,115.1691261,1.0,New modern 4 BR villa - pool -gazebo 5min Seminyak,Seminyak,False,10,329,nightly,11,False,2,entire_home,1,,False,1.0
+18785945,2.0,1,6,False,Kuta Utara,"en,es,id",-8.646467,115.139442,0.7,Bali Monkey House_Surf Camp - Dorm B - Bed 1A,Canggu,False,6,10,nightly,33,False,0,shared_room,1,,False,0.85
+22683924,2.0,2,4,False,Denpasar Selatan,,-8.696920341,115.2640547,1.0,"Holiday Home Rumah Intan, 4 pers. te Sanur-Bali",Sanur,False,4,70,nightly,47,False,0,entire_home,1,,False,1.0
+16576237,1.0,1,1,False,"Bali, ID","en,id",-8.700574775,115.1757919,1.0,1 Bedroom Private Villa Seminyak,Legian,False,2,88,nightly,11,False,7,entire_home,1,4.5,False,1.0
+21401509,3.0,3,3,False,Ubud,,-8.507054363,115.2441914,1.0,Sayan Tropical 3 bedroom house with stunning view,Ubud,False,6,139,nightly,11,False,0,entire_home,1,,False,1.0
+10501716,1.0,1,2,False,Kintamani,,-8.280536,115.362083,1.0,The Cave Twin with Hike Package,Kintamani,False,2,124,nightly,3,False,0,private_room,1,,False,1.0
+21599558,1.0,1,1,False,Seminyak,"en,fr,id,tl,zh",-8.680590671,115.1612883,1.0,Designer chic urban The Layar - Villa 2B  1BR in Seminyak,Seminyak,False,2,367,nightly,11,False,0,entire_home,1,,False,1.0
+20414822,8.0,8,8,False,Nusapenida,"en,id",-8.692926,115.44072,1.0,Budgeting Guest House Lembongan,Nusa Lembongan/Nusa Ceningan,False,16,38,nightly,33,False,8,private_room,1,4.5,False,1.0
+24197884,1.0,1,1,False,Denpasar Selatan,en,-8.707468,115.246887,0.75,Jineng Bungalow,Sanur,True,3,97,nightly,65,False,0,private_room,1,,False,0.85
+17018522,2.0,2,2,False,Kuta Utara,,-8.682015991,115.1601128,1.0,Two Bedroom Private Pool Villa Bali Style,Seminyak,False,6,336,nightly,11,False,1,entire_home,1,,False,1.0
+10416524,1.0,1,1,False,Ubud,"en,id",-8.507892058,115.253885,0.85,Deluxe Room Saka Vilage Resort Ubud,Ubud,False,2,38,nightly,11,False,65,private_room,1,4.5,False,0.9
+23984676,2.0,2,3,False,Ubud,,-8.542178873,115.2652516,1.0,2 private bedroom with pool,Bali,True,4,165,nightly,11,False,0,private_room,1,,False,1.0
+885537,1.0,1,1,False,Manggis,en,-8.500376707,115.5564334,0.7,BaliPalmsResort VillaLotusCandiDasa,Candidasa,False,2,39,nightly,1,False,86,entire_home,1,4.5,False,0.9
+16033905,2.0,2,2,False,Denpasar Selatan,"en,fr,id",-8.687827,115.260544,1.0,Karmagali Boutique Suites 2 br Bungalow beach side,Sanur,False,4,320,nightly,43,False,0,private_room,1,,False,1.0
+11595362,5.0,5,5,False,,"en,id",-8.692517,115.16468,0.85,Seminyak 5 bedrooms pool villas,Seminyak,False,10,598,nightly,43,False,0,private_room,1,,False,0.9
+2051787,4.0,4,5,False,Seminyak,,-8.687539075,115.165827,1.0,Villa Fi - simply stunning,Seminyak,False,8,433,nightly,2,False,69,entire_home,1,5.0,True,1.0
+21504761,4.0,4,4,False,Kuta,"en,id",-8.686417206,115.1653888,1.0,"Yaz, Spacious 4 Bedroom Villa, Central Seminyak",Seminyak,False,8,358,nightly,11,False,0,entire_home,1,,False,1.0
+23421988,2.0,3,1,False,Kuta,"en,id",-8.691135006,115.168525,1.0,"Two Storey Charming 3 Bed Villa, Central Seminyak""",Seminyak,True,6,269,nightly,11,False,0,entire_home,1,,False,1.0
+9463696,1.0,1,1,False,Manggis,,-8.507613762,115.5634175,1.0,Studio Pelangi - Candidasa,Candidasa,False,2,28,nightly,1,False,84,entire_home,1,4.5,False,0.88
+5243228,1.0,2,2,False,Ubud,en,-8.535736603,115.2585418,0.75,Enjoy a second Honey Moon,Ubud,False,4,174,nightly,11,False,81,entire_home,1,4.5,False,0.91
+18437970,2.5,2,2,False,Ubud,"en,id,zh",-8.513668537,115.2372253,1.0,Comfort 2 BR Villa in Ubud,Ubud,False,4,185,nightly,11,False,0,private_room,1,,False,1.0
+20223689,1.0,1,1,False,Abang,,-8.331812869,115.6377526,0.9,Melasti Beach Bungalows Amed - Beachfront Bungalow,Amed,False,4,60,nightly,38,False,9,entire_home,1,5.0,True,0.95
+2892444,2.5,2,2,True,Canggu ,"cs,en,es,id",-8.648336032,115.1400911,1.0,villaBATU - charming retreat,Canggu,False,5,90,nightly,11,False,100,entire_home,1,4.5,True,1.0
+7099438,2.0,2,2,False,Seminyak,"en,fr,id,nl",-8.685704,115.16629,0.75,Luxury @ Pino Residence Seminyak Bali,Seminyak,False,5,151,nightly,11,False,83,entire_home,1,5.0,True,0.85
+15889877,6.0,6,6,False,Kuta Utara,"en,ru",-8.678682897,115.1630778,1.0,Stunning and Chic Complex 6 br in Oberoi/Seminyak,Seminyak,False,12,464,nightly,11,False,0,entire_home,1,,False,1.0
+9945031,1.0,1,1,False,Ubud,"en,id,ms",-8.515370607,115.265206,1.0,Teba House Ubud | Standard Room,Ubud,False,2,11,nightly,3,False,88,private_room,1,4.5,False,1.0
+13609966,4.0,4,4,False,Kabupaten Badung,,-8.672557911,115.1541462,0.9,"Victoria Estates, Seminyak",North Kuta,False,12,512,nightly,11,False,0,entire_home,1,,True,0.9
+19558272,4.5,4,4,False,Kabupaten Badung,"en,id",-8.688074,115.156578,1.0,"Green-Tiga, Luxury 4 BR Heart of Seminyak",Seminyak,False,8,743,nightly,11,False,0,entire_home,1,,False,1.0
+3506986,3.0,3,2,False,South Kuta,,-8.786786934,115.1901991,0.9,The Amarta pool villa in Jimbaran,Jimbaran,False,6,262,nightly,11,False,0,private_room,1,,False,0.95
+18145760,2.0,2,3,False,Seminyak,,-8.673342,115.173767,1.0,"Tropical&Spacious 2 bedroom Villa, Seminyak",North Kuta,False,6,102,nightly,11,False,4,entire_home,1,5.0,True,1.0
+8576784,8.0,8,10,False,Kuta,"en,id,ms",-8.710295499,115.1878668,1.0,Comfy House for Budget Group (2),Denpasar,False,16,195,nightly,2,False,5,entire_home,1,4.5,False,0.95
+23670164,1.0,1,1,False,North Kuta,"en,id,ja,zh",-8.652997518,115.1325514,1.0,Villa with Stylish Interior and Private Pool,Canggu,True,2,45,nightly,11,False,2,entire_home,1,,False,1.0
+19721109,1.0,0,1,False,South Denpasar,,-8.686774517,115.2589217,0.78,RAJ SINDHU SANUR,Sanur,False,2,28,nightly,33,False,5,private_room,1,5.0,False,0.95
+3806089,3.0,2,4,False,Ubud,"en,id",-8.505967,115.252998,0.88,ArtManor - Sunny 2 Bedroom Family Friendly Villa,Ubud,False,6,92,nightly,43,False,48,private_room,1,5.0,True,0.95
+17866591,3.0,3,3,False,Kuta Selatan,"en,id",-8.839297547,115.1433934,1.0,"Serenita, Luxury 3 Bedroom Villa, Uluwatu",South Kuta/Bukit Peninsula,False,6,546,nightly,11,False,0,entire_home,1,,False,1.0
+15781919,1.0,1,1,False,Klungkung Sub-District,"en,id,zh",-8.680175798,115.5173916,1.0,EASY Bed & B'fast w / green garden at Nusa Penida,Nusa Penida,False,2,32,nightly,3,False,0,entire_home,1,,False,1.0
+17309669,1.0,1,1,False,ubud,"en,id,ms",-8.505103984,115.2542531,0.9,Balinese style private room,Ubud,False,2,46,nightly,43,False,36,private_room,1,4.5,False,0.9
+157298,2.0,3,3,False,Kuta,,-8.78250084,115.161589,1.0,"Jimbaran Beach Residence, BEACH 50m",Jimbaran,False,6,149,nightly,11,False,11,entire_home,1,4.5,False,0.96
+21637811,1.0,1,1,False,Kuta Selatan,"en,id,ja,zh",-8.808378796,115.1140262,0.95,Surfer Room with Ocean View Rooftop!,South Kuta/Bukit Peninsula,False,2,21,nightly,40,False,12,private_room,1,4.5,False,0.95
+20443130,3.0,3,4,False,Kuta Utara,,-8.673177454,115.1463846,1.0,Bale Gede Luxury Villa (close to the Beach),North Kuta,False,6,337,nightly,11,False,0,private_room,1,,False,1.0
+15636518,2.0,2,2,False,Kuta,"en,he,hi,id,ms,zh",-8.676506,115.166641,0.88,Cozy 2BR villa w pool in Seminyak,North Kuta,False,4,131,nightly,11,False,36,entire_home,1,5.0,True,0.97
+23905426,3.0,3,5,False,Bali,en,-8.698516943,115.2632012,1.0,VILLA ATHENA 1,Sanur,True,6,309,nightly,1,False,0,entire_home,1,,False,1.0
+14205747,4.0,4,4,False,Kuta Utara,"en,id",-8.658798604,115.1346301,0.9,4 Bedroom Luxury Villa  Delmar at Brawa Beach,Canggu,False,8,484,nightly,11,False,1,entire_home,1,,False,0.95
+12375210,2.0,2,2,False,South Kuta,"en,id",-8.786836,115.169106,0.75,Mali Raj,Jimbaran,False,4,67,nightly,2,False,16,entire_home,1,5.0,True,0.95
+2022680,1.0,1,1,False,Kuta,,-8.68679,115.169518,1.0,Great One Bedroom Villas - Seminyak,Seminyak,False,2,67,nightly,11,False,92,entire_home,1,5.0,True,1.0
+15931091,2.0,1,3,False,Kuta,"en,id,it",-8.764916095,115.1699839,0.85,Vlad Bali Villa,Jimbaran,False,5,149,nightly,11,False,0,private_room,1,,False,0.95
+20921368,3.0,3,3,False,Denpasar Selatan,"en,id",-8.70005,115.249641,0.9,*Unik and Comfortable* AURA JOGLO VILLA No.1,Sanur,False,6,103,nightly,11,False,0,private_room,1,,False,0.95
+21413349,4.0,4,4,False,Kuta Utara,"en,id",-8.668632673,115.1592902,0.9,"HOT DEAL!4bd,3min to beach,famous resto,cafes,bars",North Kuta,False,8,206,nightly,11,False,3,entire_home,1,4.5,False,0.95
+899419,1.0,1,1,False,Canggu ,,-8.657139391,115.1281434,1.0,Villa Phoenix room #2,Canggu,False,2,90,nightly,11,False,177,private_room,1,4.5,False,1.0
+16816537,1.0,1,1,False,Kuta Utara,,-8.652855381,115.131571,0.85,Bali Fullmoon Guest House ( Room 1 ),Canggu,False,2,28,nightly,40,False,21,private_room,1,5.0,False,1.0
+22815630,3.0,3,3,False,Kuta Selatan,"en,id",-8.766825998,115.2169525,1.0,HOT PROMO-Luxury 3 BR Villa at Tanjung Benoa Bay,South Kuta/Bukit Peninsula,False,6,531,nightly,11,False,0,entire_home,1,,False,1.0
+21599556,3.0,3,3,False,Seminyak,"en,fr,id,tl,zh",-8.67943428,115.1606464,1.0,Designer chic urban The Layar - Villa 22  3BR in Seminyak,Seminyak,False,6,613,nightly,11,False,0,entire_home,1,,False,1.0
+2501600,2.0,2,2,False,Seminyak,en,-8.689861799,115.1635957,1.0,BALI - MODERN STYLISH PENTHOUSE,Seminyak,False,4,165,nightly,2,False,2,entire_home,1,,False,1.0
+4029192,1.0,1,1,False,Karangasem,"en,id",-8.336191868,115.6508976,0.79,Cozy Beach House Amed-Putra Lebah,Amed,False,2,45,nightly,60,False,30,entire_home,1,4.5,True,0.9
+4655632,1.0,1,1,False,Ubud,"en,id",-8.509277856,115.2682104,0.75,One bedroom with Jacuzzi,Ubud,False,2,67,nightly,11,False,7,private_room,1,5.0,False,0.75
+22979536,15.0,15,30,False,Kuta Selatan,"en,id",-8.711795526,115.1691631,1.0,Perfect place for Family/Company Gathering - WH15,Legian,False,16,674,nightly,65,False,0,private_room,1,,False,1.0
+21493145,2.0,2,1,False,Denpasar Selatan,,-8.701635896,115.2515392,1.0,"2BR, Sleep 3 person, Pool Villa, Private Parking",Sanur,False,3,90,nightly,11,False,0,entire_home,1,,False,1.0
+3595344,5.0,7,11,False,North Kuta,,-8.690336058,115.1697723,0.3,7 bedroom Seminyak Seasalt Hibiscus Villa,Seminyak,False,16,613,nightly,11,False,0,entire_home,1,,False,1.0
+23508934,1.0,1,2,False,Ubud,"en,id,nl",-8.507846,115.240952,1.0,"Two Bedroom Boutique Villa in Sayan, Ubud",Ubud,True,4,188,nightly,11,False,0,entire_home,1,,True,1.0
+21428655,3.0,3,3,False,Manggis,"en,id",-8.501733143,115.5410727,1.0,"Stunning clifftop luxury 3 bed villa, Candidasa""",Bali,False,6,536,nightly,11,False,0,entire_home,1,,False,1.0
+22474814,4.5,4,4,False,Kuta Selatan,,-8.799719078,115.1503853,0.75,Mella Villas Jimbaran,Jimbaran,False,8,195,nightly,11,False,0,private_room,1,,False,0.9
+1230367,2.0,2,2,True,Kuta,"en,fr,id",-8.69401438,115.1641278,0.95,Villa Tiga in Nest Villas - 4 pers.,Seminyak,False,4,291,nightly,11,False,41,entire_home,1,5.0,True,0.95
+2877007,4.0,4,4,False,Brawa,"en,id,nl",-8.670108393,115.1441529,1.0,Villa Puro Blanco By Balion,Canggu,False,8,505,nightly,11,False,0,entire_home,1,,False,1.0
+6034769,1.0,1,1,False,Kuta,,-8.718305388,115.1715215,0.75,Full Furnished Apt. Near the Beach,Kuta Village,False,3,37,nightly,1,False,9,entire_home,1,5.0,True,0.92
+19425795,2.0,1,1,False,Pererenan,"de,en,es,fr,it",-8.647913051,115.1307171,1.0,Luxury 3 bed Villa with Private Pool close to Echo Beach,Canggu,False,2,227,nightly,11,False,0,entire_home,1,,False,1.0
+22946909,2.0,2,2,False,Payangan,"en,id",-8.44530607,115.2546346,1.0,2 bedroom private villa Pondok Surya Ubud,Bali,False,4,349,nightly,11,False,0,entire_home,1,,False,1.0
+19303588,6.5,8,8,False,Kuta Utara,"en,fr,id",-8.636133923,115.1564002,0.8,Luxury Colonial  Modern Private Mansion,North Kuta,False,14,386,nightly,11,False,0,entire_home,1,,False,0.9
+13648818,3.0,3,3,False,Kuta Selatan,"en,fr,it",-8.830890327,115.152317,1.0,Romantica Villa Italiana (3BR_garden_swimmingpool),South Kuta/Bukit Peninsula,False,6,97,nightly,11,False,37,entire_home,1,5.0,True,1.0
+7584477,1.0,1,2,False,Kuta Utara,,-8.664533298,115.1474171,0.35,2 BEDROOMS VILLA - MERLU CANGGU,Canggu,False,4,402,nightly,11,False,0,private_room,1,,False,0.92
+9272481,5.5,1,1,False,Ubud,"en,id",-8.499008101,115.2654109,0.85,Ubud Room's B&B Uniqueness in simplicity,Ubud,False,2,14,nightly,3,False,101,private_room,1,5.0,True,0.9
+5397503,3.0,3,3,False,Canggu,"de,en,fr",-8.647891132,115.154093,0.75,Villa Tavia Luxury Home in Canggu,North Kuta,False,6,309,nightly,11,False,5,entire_home,1,5.0,False,0.9
+23222223,1.0,1,1,False,Kuta Utara,"en,id",-8.650591705,115.1563495,1.0,Pool Room,North Kuta,True,2,80,nightly,43,False,2,private_room,1,,False,0.86
+21428613,1.0,1,1,False,"Karangasem Amlapura, Nusa Tenggara Barat",,-8.333896287,115.639303,0.85,"AC / HOT WATER / MINI BAR / WIFI ,d’uma homestay",Amed,False,2,25,nightly,40,False,1,private_room,1,,False,0.9
+2653695,1.0,1,1,False,"Bunutan, Amed, Kangaresem","de,en,fr,id,ms,ru,uk",-8.347154587,115.680149,0.75,Anugerah Villas Boutique Resort 2,Amed,False,12,27,nightly,3,False,49,entire_home,1,4.5,False,0.98
+17348184,3.5,3,3,False,Kuta Selatan,,-8.839769,115.15242,0.75,Spectacular 5* Villa with Pool and Rooftop Dining,South Kuta/Bukit Peninsula,False,8,187,nightly,11,False,4,entire_home,1,4.5,False,1.0
+14019185,1.0,0,1,False,Kuta,"en,id",-8.699315631,115.1765364,0.6,Comfortable Studio Room in Kuta (208),Legian,False,2,25,nightly,1,False,3,entire_home,1,5.0,False,0.8
+14778801,3.0,3,3,False,Seminyak,"en,es,ru,uk",-8.692467,115.166,0.88,Isabella 3br Chic Villa CENTRAL SEMINYAK. PROMO,Seminyak,False,7,175,nightly,11,False,58,entire_home,1,4.5,False,0.97
+24209086,3.5,3,3,False,Denpasar Selatan,"en,es,id,it",-8.707826194,115.2484208,0.8,"Elegant 3 Beds Pool Villa close to Beach, Zendoa",Sanur,True,6,175,nightly,11,False,0,entire_home,1,,False,0.95
+21598248,6.0,6,9,False,The Bukit,"en,fr,id,tl,zh",-8.845834245,115.1815579,1.0,Modern grandeur clifftop The Pala - an elite haven 6BR on The Bukit,South Kuta/Bukit Peninsula,False,12,2570,nightly,11,False,0,entire_home,1,,False,1.0
+23190052,4.0,3,3,False,Kuta Utara,,-8.648265366,115.1689098,0.7,Bali Tropical Villa,North Kuta,True,6,90,nightly,11,False,1,entire_home,1,,True,0.9
+18097609,2.0,2,4,False,Kuta Selatan,"en,id",-8.771365999,115.1792528,1.0,"Ketut 2 Bedroom Villa, Spa + Gym, Jimbaran",Jimbaran,False,4,136,nightly,11,False,0,entire_home,1,,False,1.0
+12176227,1.0,1,1,False,Abang,"en,id",-8.334898,115.646133,1.0,"Classic Beach Villa 4, in Amed",Amed,False,2,28,nightly,43,False,26,private_room,1,4.5,False,1.0
+21599521,3.0,3,4,False,Seminyak,"en,fr,id,tl,zh",-8.682720571,115.1547387,1.0,Traditional touch urban Des Indes II - an elite haven 3BR in Seminyak,Seminyak,False,6,643,nightly,11,False,0,entire_home,1,,False,1.0
+16408169,4.0,4,5,False,Kuta Utara,"en,id",-8.662717,115.146065,1.0,"Villa Okmar, 4 BR Luxury Berawa",Canggu,False,8,417,nightly,11,False,0,entire_home,1,,False,1.0
+21616098,3.0,3,3,False,Kuta Utara,,-8.666216269,115.1622939,1.0,Luxury 3BR Private Pool Villa Umalas Bali,North Kuta,False,6,567,nightly,11,False,0,entire_home,1,,False,1.0
+3577588,1.0,1,1,False,Kuta,"ar,en,id",-8.711898382,115.1803756,0.95,Furnished Apartment1,Kuta Village,False,2,20,nightly,1,False,18,entire_home,1,5.0,True,1.0
+19218217,1.0,1,1,False,Kuta Utara,,-8.659799702,115.1492532,0.8,PRIVATE ROOM PERWITA VILLA C BY SILA DHARMA,North Kuta,False,2,112,nightly,11,False,0,shared_room,1,,False,0.95
+22927006,5.0,5,5,False,Kuta Utara,"en,id",-8.665455075,115.141985,1.0,5 BDR Villa Valentine Canggu,Canggu,False,10,613,nightly,11,False,0,private_room,1,,False,1.0
+20194668,1.5,1,1,False,Kuta Selatan,"de,en,fr,id,nl",-8.807407947,115.1752243,1.0,Relaxing stay in small resort with luxury Spa,South Kuta/Bukit Peninsula,False,2,177,nightly,11,False,1,entire_home,1,,False,1.0
+20155490,4.0,4,4,False,Kuta Utara,"en,id",-8.674846848,115.1764077,1.0,"Zolina, 4 Bedroom Villa,Feature Pool,Near Seminyak",North Kuta,False,8,404,nightly,11,False,0,entire_home,1,,False,1.0
+13944207,3.0,3,3,False,Kabupaten Badung,"en,id",-8.68425718,115.158656,0.85,3 Bedroom SooBali White Stone,Seminyak,False,5,172,nightly,11,False,13,entire_home,1,4.5,False,0.9
+20803487,1.0,1,0,False,Kuta Utara,,-8.642386846,115.1371266,0.7,LĪLĀ BOUTIK RESIDENCE #UNIT 2,Canggu,False,2,60,nightly,43,False,22,private_room,1,5.0,False,0.86
+1043543,1.0,1,6,False,North Kuta,"en,id",-8.656761983,115.1399706,1.0,Canggu Surf Hostel Room 3,Canggu,False,6,10,nightly,2,False,26,shared_room,1,4.5,False,0.95
+18939145,1.0,1,1,False,Kuta,"en,id",-8.700831006,115.1673348,1.0,Cozy Room with Breakfast in Legian Street,Legian,False,2,52,nightly,33,False,1,private_room,1,,False,0.75
+15669226,1.0,1,2,False,,,-8.792643,115.124458,1.0,*ROBINSON CRUSOE* bungalow tiga next to Balangan,Jimbaran,False,3,88,nightly,38,False,2,entire_home,1,,False,1.0
+3523122,1.0,1,1,False,Ubud,"da,en",-8.490417732,115.2831979,0.8,"1 b. Antique Java teak house , pool",Ubud,False,2,205,nightly,2,False,2,entire_home,1,,False,0.86
+13837308,2.0,2,2,False,Ubud,,-8.506354045,115.2722796,0.56,Mana Sari- Luxurious 2 Bedroom Private Abode,Ubud,False,4,269,nightly,11,False,6,entire_home,1,5.0,False,0.85
+18586778,6.5,6,6,False,Kuta Utara,"en,fr,id",-8.680792896,115.1720907,1.0,#KF1 Oberoi 10mn walk Central Seminyak Villa,North Kuta,False,16,391,nightly,11,False,0,entire_home,1,,False,1.0
+22447773,1.0,8,1,False,Badung,,-8.765930018,115.1713162,0.8,Luxury Room with Low Budget near beach and Airport,Jimbaran,False,2,18,nightly,1,False,2,private_room,1,,False,0.95
+12093464,1.0,1,1,False,Kuta Selatan,"en,id,nl",-8.812696,115.100159,1.0,"Suara Ombak Bingin #2, Bird House Bali",South Kuta/Bukit Peninsula,False,2,131,nightly,38,False,40,entire_home,1,4.5,False,1.0
+898795,4.0,5,5,False,Denpasar Timur,,-8.666310745,115.2360698,1.0,Bali Corner Residence,Denpasar,False,10,225,nightly,2,False,6,entire_home,1,5.0,False,1.0
+867787,1.0,1,1,False,Ubud,,-8.502633474,115.2527465,1.0,Shimha Private Retreat,Ubud,False,2,127,nightly,11,False,163,private_room,1,5.0,True,1.0
+21598251,1.0,1,1,False,Kuta Selatan,en,-8.689955683,115.1609332,1.0,Deluxe Room Near Double Six @TijiliSeminyak,Seminyak,False,2,54,nightly,42,False,3,private_room,1,4.5,False,1.0
+3346701,3.0,3,3,False,Kuta,"en,id",-8.695881739,115.1705041,0.85,Kuta Villa. Double six beach,Seminyak,False,7,93,nightly,11,False,148,entire_home,1,4.5,False,0.9
+12257596,3.0,3,3,False,Ubud,"en,id",-8.490133485,115.2660452,0.85,Luwak Ubud Villas 3 Bedroom,Ubud,False,6,439,nightly,11,False,4,entire_home,1,5.0,False,0.9
+16587583,2.0,2,4,False,Ubud,,-8.507099242,115.2593595,0.6,"Villa Sungai, Rivertop Villa in Central Ubud, Bali",Ubud,False,4,93,nightly,11,False,13,entire_home,1,4.5,False,0.79
+16866091,4.0,3,4,False,Denpasar Selatan,,-8.706222729,115.2490858,0.5,Sanur Tropical living villa with pool pond 6/7 pax,Sanur,False,7,371,nightly,11,False,0,entire_home,1,,False,0.9
+16454695,1.0,1,1,False,Gianyar,,-8.517463704,115.2671953,0.82,Gangga house ubud.deluxe studio,Ubud,False,2,14,nightly,40,False,23,private_room,1,5.0,True,0.85
+2229029,4.0,3,3,False,Ubud,"en,id",-8.473504767,115.2703744,0.8,Villa Samaki 3 bedroom,Ubud,False,6,505,nightly,11,False,2,entire_home,1,,False,0.9
+15990450,3.0,3,3,False,Ubud,"en,id",-8.508211014,115.2746298,1.0,3BR Wana Sara Villas,Ubud,False,5,185,nightly,11,False,0,entire_home,1,,False,1.0
+22344989,4.0,4,4,False,Kuta Utara,"en,id",-8.653792854,115.1475142,1.0,4 BDR Trovical Villa Canggu,Canggu,False,8,427,nightly,11,False,0,entire_home,1,,False,1.0
+7053085,2.5,2,4,False,Jimbaran,id,-8.768478668,115.1712174,0.8,Jimbaran Bay Beach Bungalow,Jimbaran,False,5,81,nightly,11,False,46,entire_home,1,5.0,True,0.9
+16005054,1.0,2,2,False,Ubud,,-8.501830424,115.259631,0.9,Unique Rice Field Joglo Ravine Suite,Ubud,False,6,99,nightly,44,False,36,private_room,1,5.0,True,0.9
+18743699,1.0,1,1,False,Kuta Utara,"en,id,ja,zh",-8.65531817,115.1409616,1.0,Clean and Modern Room with Fast Wi-Fi in Canggu #D,Canggu,False,2,29,nightly,40,False,28,private_room,1,4.5,False,1.0
+14227332,2.5,2,2,False,Gianyar ,en,-8.531331124,115.2809516,0.82,Tranquillity Villa Surya Ubud #2 Bed Private Pool.,Ubud,False,4,110,nightly,3,False,12,private_room,1,5.0,False,0.95
+23726011,2.0,2,2,False,Kuta Utara,en,-8.684870994,115.1597578,1.0,Gaya Villa - 2 BR - Oberoi,Seminyak,True,4,100,nightly,11,False,2,entire_home,1,,False,1.0
+22890589,3.0,3,3,False,Kuta Utara,"en,id",-8.667985092,115.1567723,1.0,3 BDR Villa in Umalas,North Kuta,False,6,361,nightly,11,False,0,entire_home,1,,False,1.0
+21915811,9.0,9,10,False,Sanur-Ketewel,"en,fr,id,tl,zh",-8.696750263,115.2658036,1.0,Colonial splendour botanical Villa Batujimbar - an elite haven 9BR in Sanur-Ketewel,Sanur,False,18,1892,nightly,11,False,0,entire_home,1,,False,1.0
+23692628,2.0,2,2,False,Kuta Utara,,-8.652078071,115.1360175,0.8,Villa Kelapa Hijau,Canggu,True,4,114,nightly,11,False,1,entire_home,1,,False,0.9
+2919759,4.0,4,4,False,Badung Regency,"en,id",-8.696378185,115.1707269,1.0,"Nani, Luxury 4 Bedroom Villa, Seminyak",Seminyak,False,8,340,nightly,11,False,6,entire_home,1,4.5,False,1.0
+15376239,3.0,3,5,False,Seminyak,,-8.684151956,115.1586465,1.0,STUNNING 3/4 BR IN BEST LOCATION IN SEMINYAK,Seminyak,False,6,198,nightly,11,False,23,entire_home,1,5.0,True,0.9
+23005301,3.0,3,3,False,Kuta,"en,id",-8.691099461,115.1577325,1.0,3 Bedroom Villa 100meters from Seminyak Beach;,Seminyak,False,6,299,nightly,11,False,0,entire_home,1,,False,1.0
+5961642,7.5,7,7,False,Seminyak,"en,fr,id",-8.680717743,115.1700581,1.0,#KG4 7BR Oberoi 10mn walk Seminyak Central villa,North Kuta,False,16,433,nightly,11,False,1,entire_home,1,,False,1.0
+10476964,3.0,3,3,False,Kuta,"en,id,zh",-8.704136584,115.1782746,0.8,"3BR Villa with Pool, Kuta -Seminyak",Legian,False,6,102,nightly,11,False,1,entire_home,1,,False,0.95
+8978824,1.0,1,1,False,Kuta Utara,"en,es,fr,id,it",-8.654702306,115.1283931,1.0,★SUPERB LOCATION★APARTMENT IN HEART OF CANGGU★#2,Canggu,False,3,57,nightly,1,False,60,entire_home,1,4.5,False,1.0
+22108495,2.5,2,2,False,Kuta Utara,"en,id",-8.666740925,115.1476837,1.0,"Staff Service, Book 2 BR Delmar at Canggu",Canggu,False,4,304,nightly,11,False,0,entire_home,1,,False,1.0
+7246243,3.0,3,5,False,Sanur,"de,en,id,it",-8.699014063,115.2598715,0.79,"Lovely, teak, joglo houses & pool",Sanur,False,8,129,nightly,11,False,63,entire_home,1,5.0,True,0.9
+16591350,2.0,2,2,False,Manggis,,-8.500695755,115.5355454,0.8,AbaloneResort Bungalow FamilyRoom,Bali,False,5,97,nightly,38,False,7,entire_home,1,4.5,False,0.85
+4519909,2.5,2,2,False,North Kuta,"en,id",-8.65343128,115.1435199,1.0,2BR villa KIWI near the beach,Canggu,False,4,113,nightly,11,False,138,entire_home,1,5.0,True,1.0
+4305405,1.0,1,1,False,Kuta,"en,id",-8.720638833,115.1752868,1.0,Samsara Inn,Kuta Village,False,2,32,nightly,3,False,119,private_room,1,4.5,False,0.95
+20939956,3.0,3,3,False,Kuta,,-8.693723202,115.164362,0.7,Villa Flori1 - Luxury 3 Bedroom Villa by the Beach,Seminyak,False,6,165,nightly,11,False,5,entire_home,1,4.5,False,0.9
+6310120,5.0,5,5,False,Kuta,"en,id",-8.691538913,115.1667855,1.0,"5 Bedroom, 2 Villas Side by Side, 2 Swimming Pool",Seminyak,False,10,345,nightly,11,False,1,entire_home,1,,False,1.0
+16352784,1.0,1,2,False,Sanur Kauh ,,-8.687994934,115.2538349,0.78,"SANUR. beautiful room, garden, pool",Sanur,False,3,19,nightly,2,False,18,private_room,1,5.0,True,0.9
+18877729,3.0,3,3,False,Kuta,,-8.706405172,115.1800758,0.9,"Experience stay at 3 bed rooms villa in Kuta, Bali",Kuta Village,False,6,284,nightly,11,False,1,entire_home,1,,False,0.95
+15942439,1.0,1,1,False,Kuta,,-8.697461977,115.1751248,1.0,Great Value Up to 50% off Luxury Hotel Seminyak,Legian,False,3,25,nightly,43,False,21,private_room,1,4.5,False,1.0
+15105388,1.0,1,1,False,Kuta,"en,th",-8.719173926,115.1712996,1.0,Charming retreat for 2 in Badung,Kuta Village,False,2,123,nightly,38,False,0,entire_home,1,,False,1.0
+23110720,3.0,4,4,False,Kuta Utara,"en,es,fr,id",-8.669593592,115.1443415,1.0,WALKING DISTANCE TO BEACH - LITTLE BUNGA DESA 4BR,Canggu,True,8,1054,nightly,11,False,0,entire_home,1,,True,1.0
+4146768,3.0,3,3,False,Denpasar,"en,id",-8.69160177,115.2645422,1.0,"3 Bedroom Villa by the beach, Sanur",Sanur,False,6,134,nightly,11,False,6,entire_home,1,3.5,False,1.0
+10500778,1.5,1,1,False,Sanur,"en,id",-8.706838843,115.2488488,0.9,"Villa Cowbell : Grass roofs, spacious ,exclusive",Sanur,False,2,64,nightly,11,False,0,private_room,1,,False,0.9
+23009463,1.0,1,1,False,Kuta Utara,"en,id,pt,zh",-8.653080002,115.1369808,1.0,Tranquil Room in Canggu Ricefield Hype Spots #D2,Canggu,False,2,34,nightly,53,False,4,private_room,1,5.0,False,1.0
+15762579,5.0,5,5,False,Kuta,"en,id",-8.685251763,115.1586506,1.0,"Stylish & Elegant 5 Bedroom Luxury Villa,Seminyak;",Seminyak,False,10,773,nightly,11,False,0,entire_home,1,,False,1.0
+2885089,2.0,2,3,False,"Seminyak, Bali, Indonesia","en,id",-8.679034713,115.1634987,0.67,"PROMO 10%off published Day Rate April, May, & June",Seminyak,False,5,125,nightly,11,False,45,entire_home,1,5.0,True,1.0
+6221607,4.0,3,3,False,Karangasem,"en,ja",-8.507288888,115.5652441,0.85,"""Illegally"" Near The Waves In Bali",Bali,False,6,82,nightly,2,False,67,entire_home,1,4.5,False,1.0
+19227664,1.0,0,1,False,,,-8.702616962,115.1708031,1.0,#1 Super Deluxe Room @ Lokha Legian,Legian,False,2,0,nightly,11,False,0,entire_home,1,,False,1.0
+21258569,1.0,1,1,False,Kuta Selatan,"en,id",-8.815939144,115.1147408,1.0,One Bedroom Luxury G Villas Padang Padang Beach 2,South Kuta/Bukit Peninsula,False,2,135,nightly,11,False,0,entire_home,1,,False,1.0
+23156582,1.0,1,1,False,Denpasar,,-8.689533993,115.2638438,1.0,"Private room in the heart of Sanur, Sari Villa",Sanur,True,2,33,nightly,45,False,1,private_room,1,,False,1.0
+18080615,2.0,2,3,False,,"en,es,he,id",-8.512437782,115.5763733,0.85,Villa Las Brisas - 2 bed & Pool in Great Location,Candidasa,False,5,76,nightly,11,False,1,entire_home,1,,False,1.0
+21177753,1.0,1,1,False,Kuta,"en,id,ms",-8.706819026,115.1793638,1.0,Honeymoon 1BR Private Pool Villa Legian Kuta #218,Kuta Village,False,2,128,nightly,65,False,1,private_room,1,,False,0.84
+21158038,2.5,2,2,False,Kuta Utara,"en,id",-8.660200667,115.1532959,1.0,Villa BIG PROMO,North Kuta,False,4,81,nightly,11,False,0,entire_home,1,,False,0.9
+15975056,3.0,3,3,False,Seminyak,"en,id,ja",-8.693416,115.171356,1.0,Fairy Tale Bali Villa ★ Seminyak,Seminyak,False,6,211,nightly,11,False,9,entire_home,1,5.0,False,1.0
+14695373,1.0,1,1,False,Ubud,,-8.501893509,115.2625028,0.7,CENTRAL UBUD VILLA - VOLCANO & PADDIE FIELD VIEWS,Ubud,False,2,31,nightly,11,False,52,private_room,1,4.5,False,1.0
+19645889,4.0,3,3,False,Kuta Utara,,-8.670243256,115.1442911,1.0,Gorgeous and Private 3 BR villa at the beach,Canggu,False,6,410,nightly,11,False,1,entire_home,1,,False,1.0
+23402007,3.0,1,1,False,Kabupaten Badung,,-8.766303506,115.1749541,0.85,"Kedonganan Home Stay, Wayan B Luck",Jimbaran,True,2,10,nightly,1,False,1,private_room,1,,False,0.9
+23421033,10.5,10,12,False,Kuta,,-8.707207166,115.1797588,1.0,"10 Bedrooms villa , Kuta 10 15 Minutes to Seminyak",Kuta Village,True,16,896,nightly,2,False,0,entire_home,1,,False,1.0
+13944874,6.0,6,7,False,Seminyak,"en,id",-8.692250355,115.1645941,1.0,"6 Bedrooms, 2 villas, 2 pools, great staff service",Seminyak,False,12,438,nightly,11,False,0,entire_home,1,,False,1.0
+11217561,2.0,2,2,False,Karangasem Regency,"en,id",-8.346054,115.672287,0.8,Villa Adi Garden Retreat,Amed,False,4,62,nightly,11,False,3,entire_home,1,5.0,False,0.85
+1990387,4.0,3,4,False,North Kuta,"en,fr,id",-8.67907673,115.1617476,1.0,"Villa Miro - Luxury, 3 Bed, Central Seminyak",Seminyak,False,7,447,nightly,11,False,1,entire_home,1,,False,1.0
+11219821,1.0,1,1,False,Kuta Selatan,"en,id,nl",-8.80626,115.116005,0.8,"Suara Ombak Bingin #1, Chart House Bali",South Kuta/Bukit Peninsula,False,2,133,nightly,38,False,4,entire_home,1,5.0,False,0.9
+11363013,3.0,3,3,False,Buleleng Regency,"en,id",-8.176639465,115.0260353,0.7,Star View Villa with Infinity Pool & Roof Terrace,Bali,False,6,57,nightly,11,False,12,entire_home,1,5.0,False,0.85
+19972666,1.0,1,1,False,"Legian, Kuta, Kabupaten Badung","en,id",-8.710043446,115.1726816,0.8,Pool Access Room #1 Legian,Legian,False,2,53,nightly,33,False,0,private_room,1,,False,0.85
+21777388,1.0,1,1,False,Kuta,"en,id",-8.706618873,115.1790832,1.0,ROMANTIC 1 BR PRIVATE POOL VILLA AT KUTA LEGIAN,Kuta Village,False,2,127,nightly,11,False,1,entire_home,1,,False,1.0
+9571862,1.0,1,2,False,Lembongan,,-8.683789,115.433434,0.85,The Sunjaya Family Room,Nusa Lembongan/Nusa Ceningan,False,4,39,nightly,3,False,9,private_room,1,5.0,False,0.9
+15806910,3.5,3,4,False,Kuta,en,-8.685814986,115.1636054,0.85,"Chic,3.5bd Villa with pool, Seminyak",Seminyak,False,8,330,nightly,11,False,8,entire_home,1,4.5,False,0.95
+23902971,1.0,1,2,False,Kuta Selatan,id,-8.809774951,115.2275772,1.0,THE AYODYA PALACE --  -- At Ayodya Resort Bali,Nusa Dua,True,3,233,nightly,11,False,0,private_room,1,,False,1.0
+15636989,2.5,2,2,False,Kuta,"en,id",-8.767070263,115.1709767,1.0,LUXURY 2 BEDROOM VILLA BY JIMBARAN BEACH,Jimbaran,False,4,204,nightly,11,False,7,entire_home,1,5.0,True,0.95
+23152285,1.0,1,1,False,Nusapenida,"en,id",-8.728614705,115.5435919,1.0,La Roja Bungalow,Nusa Penida,False,2,62,nightly,38,False,3,private_room,1,5.0,False,1.0
+2533367,3.0,3,4,False,Kuta,,-8.684942427,115.1634971,1.0,Villa Tania 3BR walkable to Kudeta Beach,Seminyak,False,8,437,nightly,11,False,1,entire_home,1,,False,1.0
+4989601,3.0,3,3,False,Kuta,"en,id",-8.697261137,115.1732296,1.0,"Diana, Tropical 3 Bedroom Villa, Legian",Legian,False,6,391,nightly,11,False,0,entire_home,1,,False,1.0
+14983166,1.0,1,2,False,Ubud,"en,id",-8.50294,115.250191,0.8,Architect Designed Studios/ Camellia 1,Ubud,False,2,41,nightly,1,False,66,entire_home,1,4.5,True,0.9
+23437606,4.5,4,6,False,Kuta,"en,id,th,zh",-8.687210852,115.1751436,1.0,4BR Family/ Big group Villa in Seminyak!!,Seminyak,True,8,368,nightly,11,False,0,entire_home,1,,False,1.0
+20080593,2.0,2,2,False,Ubud,"en,id",-8.473613428,115.2723078,0.8,Tunjung Putih Villa,Ubud,False,4,155,nightly,11,False,21,entire_home,1,5.0,True,0.9
+22667518,4.0,4,6,False,Kuta,"en,id",-8.717261,115.171867,1.0,Cozy Homestay Palm Garden Close to Kuta Beach Bali,Kuta Village,False,8,57,nightly,43,False,2,private_room,1,,False,1.0
+13701922,2.0,2,4,False,Ubud,,-8.504915752,115.2486622,0.8,"Villa Cinta Spa Boutique, Sunny, Family Friendly",Ubud,False,6,172,nightly,11,False,18,entire_home,1,4.5,False,0.9
+12045933,1.0,1,1,False,Kuta Selatan,"en,es,id,ja,pt,zh",-8.791474855,115.1309736,1.0,Stone House on Clifftop Tropical Garden Oasis #12,Jimbaran,False,3,108,nightly,4,False,3,entire_home,1,5.0,False,1.0
+23926121,5.0,1,5,False,Canggu,"de,en,es,fr,id",-8.781948401,115.2256438,1.0,5BR Modern Villa Canggu Beach,South Kuta/Bukit Peninsula,True,10,654,nightly,11,False,0,entire_home,1,,False,1.0
+12079117,1.0,1,1,False,Kuta Selatan,"en,es,id,ja,pt,zh",-8.790645635,115.1292833,1.0,Limestone Lagoon Cabin in Eco-Village w/ beach #18,Jimbaran,False,3,139,nightly,4,False,11,entire_home,1,4.5,False,1.0
+22753535,3.0,3,3,False,Sukawati,"en,id",-8.627436973,115.3008851,1.0,Absolute 3 Bed Beach Front Villa in Pabean Beach;,Bali,False,6,695,nightly,11,False,0,entire_home,1,,False,1.0
+14592951,8.0,1,13,False,Denpasar Barat,,-8.706333629,115.1875892,0.67,da'HOuSeTEL (13 Bed Mix Dorm),Denpasar,False,13,10,nightly,9,False,2,shared_room,1,,False,0.89
+806210,5.0,4,8,False,Kuta,en,-8.792215375,115.1330447,1.0,Bright Open 4 Bedroom Family Villa Balangan Beach,Jimbaran,False,10,464,nightly,11,False,68,entire_home,1,4.5,True,1.0
+16164362,5.0,5,7,False,gianyar,"en,fr,id",-8.636296954,115.2906856,0.62,Patanjali Home ~ Spacious Seaside Modernity,Bali,False,12,464,nightly,2,False,10,entire_home,1,5.0,True,0.82
+20966993,1.0,2,4,False,,,-8.507085073,115.5615268,1.0,"Cottage ""KUPU-KUPU BALI"" Catra Beach Candidasa.",Bali,False,4,42,nightly,39,False,0,entire_home,1,,False,1.0
+15014424,1.0,1,1,False,"Bali, ID","en,id",-8.705519818,115.2501612,0.9,Kubu Kumpy,Sanur,False,1,26,nightly,2,False,1,entire_home,1,,False,0.95
+9828367,2.0,2,3,False,Kuta,"en,id",-8.701055815,115.1720511,0.85,Sunrise villa. 2BR. Legian street.,Legian,False,5,103,nightly,11,False,86,entire_home,1,4.5,False,1.0
+4252225,2.0,2,2,False,Ubud,"en,id",-8.504007171,115.2508617,1.0,"Nirvana Villa 1, Luxury 2 Bedroom, Ubud",Ubud,False,4,258,nightly,11,False,0,entire_home,1,,False,1.0
+20852430,3.0,3,3,False,Ubud,,-8.535564585,115.2443091,0.9,Luxury Newly house for rent- 3bed / 3 bath at Ubud,Ubud,False,6,374,nightly,2,False,1,entire_home,1,,False,0.9
+8555813,1.0,1,1,False,Kintamani,,-8.280418,115.36203,1.0,The Cave Double Bed Room,Kintamani,False,2,53,nightly,3,False,7,private_room,1,4.0,False,1.0
+18144032,4.0,2,8,False,Kuta,,-8.693103105,115.1769947,0.85,Private Villa 2 bedroom 8 guests w/ Pool- Seminyak,Seminyak,False,8,71,nightly,11,False,3,entire_home,1,4.0,False,0.9
+12042904,2.0,2,2,False,Kuta Utara,"en,id,ja",-8.680878603,115.1682882,0.65,"Gedong Bidadari Villa 2BR & private pool, Seminyak",North Kuta,False,4,59,nightly,11,False,48,entire_home,1,5.0,True,0.85
+14128294,7.0,7,12,False,Kuta Utara,"en,es,fr,id",-8.683528317,115.1654688,1.0,Superb 7 bedrooms villa in Seminyak - Villa Yoga,Seminyak,False,16,1020,nightly,11,False,3,entire_home,1,4.5,True,1.0
+6019708,4.0,4,4,False,Kuta Utara,"en,fr",-8.654408841,115.1494676,0.8,"LUXURY VILLA "" LES MEDES ""4 BEDROOMS CANGGU  BALI",Canggu,False,8,316,nightly,11,False,7,entire_home,1,4.5,False,1.0
+8490134,1.0,1,1,False,Sanur,,-8.699095123,115.2587393,1.0,Villa Sarn No.2 Sanur,Sanur,False,2,107,nightly,11,False,53,entire_home,1,5.0,False,0.85
+14016377,1.0,1,4,False,Nusapenida,,-8.693421087,115.4373526,1.0,The Villa's at Dini D'Nusa,Nusa Lembongan/Nusa Ceningan,False,2,55,nightly,11,False,42,private_room,1,5.0,False,0.86
+19973127,2.0,2,2,False,Kuta Utara,,-8.676629833,115.1575113,0.93,Villa Sammy ( Two Bedrooms with private pool ),Seminyak,False,4,169,nightly,11,False,0,private_room,1,,False,0.95
+1347556,4.0,4,4,False,Gianyar,"en,fr,id",-8.614163,115.318222,0.74,Luxury 4 Bed Room Privat  Villa Near Surfing Beach,Bali,False,8,185,nightly,43,False,12,private_room,1,5.0,False,0.85
+16605429,3.0,3,3,False,Kabupaten Badung,"en,id",-8.682963245,115.1549849,1.0,"TheColonial WhiteVilla,3bed,close tobeach,Seminyak",Seminyak,False,6,314,nightly,11,False,1,entire_home,1,,False,1.0
+18722358,3.5,4,4,False,Kuta Utara,"de,en,es,fr,id,it,ja,ms,zh",-8.636414924,115.1594096,0.71,❤$120 CANGGU 4BR 13m POOL & SPA VILLA | 9min BEACH,North Kuta,False,9,118,nightly,11,False,15,entire_home,1,4.5,False,0.93
+1809394,4.0,5,10,True,Brongbong / Celuwan Bakang ,"de,en,nl",-8.196749782,114.869386,0.96,"5* luxe Beachvilla, staff & pool",Bali,False,10,342,nightly,11,False,37,entire_home,1,5.0,True,0.96
+18415464,3.0,3,3,False,Kuta Selatan,"de,en,fr,ja,ko,nl,ru,uk,zh",-8.765479621,115.2168014,1.0,Nusa Dua - Oceanfront Pool Villa 4 - car+driver,South Kuta/Bukit Peninsula,False,6,570,nightly,11,False,0,entire_home,1,,True,1.0
+23130013,4.0,4,4,False,Kuta Utara,"en,id",-8.674452,115.156075,1.0,4 BDR Private Villa in Seminyak,Seminyak,True,8,277,nightly,11,False,0,entire_home,1,,False,1.0
+19712323,1.0,1,1,False,Ubud,"en,id,ms",-8.512039485,115.2679329,0.95,"3Floor,QueenBed,HotShower, Balcony,Bali Ubud Angel",Ubud,False,2,11,nightly,2,False,12,private_room,1,4.5,False,0.98
+16019715,1.0,1,1,False,Kuta Utara,"en,fr,id",-8.671549359,115.1670505,0.7,1BR Romantic Dream Villa near Seminyak,North Kuta,False,3,77,nightly,11,False,1,entire_home,1,,False,1.0
+4888364,3.5,4,4,False,Seminyak,"en,id,ms",-8.675414036,115.1534492,1.0,4BR - VILLA KERANG AT PETITENGET,Seminyak,False,9,278,nightly,11,False,8,entire_home,1,4.5,False,1.0
+23885139,2.0,2,3,False,Kuta,,-8.68751392,115.1764638,1.0,HOMY VILLA - 2 BEDROOMS SEMINYAK,Seminyak,True,4,94,nightly,11,False,0,entire_home,1,,True,1.0
+4986214,2.0,2,2,False,Kuta,,-8.684789186,115.1613108,1.0,NEW-SEMINYAK-VILLA ROMA-STYLE-LUXE,Seminyak,False,4,134,nightly,2,False,84,entire_home,1,5.0,False,1.0
+4472464,2.0,3,3,False,Legian,,-8.703128531,115.1679337,0.52,"3 BR Legian Villa, walk to beach",Legian,False,6,95,nightly,11,False,47,entire_home,1,4.5,False,1.0
+11555800,1.5,1,2,False,Bingin Beach,,-8.806079979,115.1158109,1.0,Coral Sands at Bingin,South Kuta/Bukit Peninsula,False,4,182,nightly,11,False,6,entire_home,1,4.5,False,1.0
+19848143,1.0,1,1,False,Kuta,,-8.690705927,115.1576925,1.0,Superior room @Bali Reski Hotel,Seminyak,False,2,29,nightly,33,False,9,private_room,1,4.0,False,1.0
+23574277,1.0,1,2,False,Denpasar Timur,"en,id",-8.638002901,115.2597281,1.0,Joglo villa Batubulan #4 -- With pool view,Denpasar,False,3,10,nightly,11,False,5,private_room,1,5.0,False,1.0
+507798,5.0,5,5,False,Kuta,,-8.691681,115.171234,1.0,Peaceful Balinese 5 bedroom villa in Seminyak,Seminyak,False,10,159,nightly,11,False,14,entire_home,1,5.0,False,0.9
+18829627,1.0,1,1,False,Kuta,,-8.681710568,115.1585136,1.0,Seminyak Bali Hip Hideaway 1 Br Suite Pool Villa,Seminyak,False,2,195,nightly,3,False,0,private_room,1,,True,0.9
+21530496,3.0,3,3,False,Denpasar Selatan,,-8.692137251,115.2600853,1.0,villa ayu,Sanur,False,6,149,nightly,11,False,0,entire_home,1,,False,1.0
+18226700,1.0,2,2,False,Abang,"en,id",-8.338481355,115.6635765,0.9,"Coral bay bungalows, family room",Amed,False,4,57,nightly,3,False,4,private_room,1,5.0,False,0.95
+6216357,3.0,2,3,False,Bondalem,,-8.111796128,115.318679,1.0,Private Oceanfront Villa North Bali,Bali,False,6,299,nightly,11,False,25,entire_home,1,4.5,True,1.0
+19353786,5.0,0,1,False,Denpasar Selatan,,-8.690924906,115.2605257,1.0,The Janan Villa Bali 10 Guest 8 Minutes Beach,Sanur,False,10,159,nightly,11,False,1,private_room,1,,False,1.0
+458805,4.0,5,8,False,Seminyak ,"en,es,fr,id,ms",-8.691522131,115.163614,1.0,Luxurious Cosy 5 bedrooms Seminyak Oberoi Beach,Seminyak,False,12,455,nightly,11,False,37,entire_home,1,5.0,True,1.0
+13870408,1.0,1,0,False,Kuta,,-8.69385159,115.1636317,1.0,VILLA BABY MELON serene temple room,Seminyak,False,2,129,nightly,11,False,35,private_room,1,4.5,True,1.0
+4950587,2.5,1,2,False,Badung ,,-8.837115768,115.1687475,0.9,Villa Uma Priyayi   - 3 BR,South Kuta/Bukit Peninsula,False,4,515,nightly,11,False,0,private_room,1,,False,0.95
+2554199,1.0,2,2,False,South Denpasar,"en,id,ja,ms",-8.682488,115.257156,0.9,2 BDRM Garden View Sayang Taman Villa 4 in Sanur,Sanur,False,4,91,nightly,2,False,59,entire_home,1,4.5,False,0.95
+13336538,1.0,1,1,False,Kuta Selatan,"en,id,ja",-8.815608541,115.097644,1.0,Surf beach cabin on the shores of Great Beaches 10,South Kuta/Bukit Peninsula,False,2,35,nightly,4,False,23,private_room,1,4.5,False,0.85
+9756112,3.5,3,3,False,Kuta Utara,,-8.64694524,115.1385529,0.7,Villa Camilla offers resort style l,Canggu,False,6,297,nightly,11,False,8,entire_home,1,4.5,False,0.85
+23442664,3.0,3,3,False,Kuta Selatan,,-8.808309685,115.1148204,0.8,Shine Bright Tropical Sweet Home,South Kuta/Bukit Peninsula,True,6,309,nightly,11,False,1,entire_home,1,,False,0.9
+7368521,4.5,5,9,False,Umalas North Seminyak,"de,en,id,it,ja",-8.654155102,115.1554088,1.0,"Try us! ""Nicest place we have ever stayed, 10/10""",North Kuta,False,15,309,nightly,11,False,50,entire_home,1,5.0,True,1.0
+22441735,4.0,4,5,False,Kuta Utara,,-8.648209,115.142334,0.8,Luxury villa with ricefields view in Canggu,Canggu,False,9,238,nightly,11,False,0,entire_home,1,,False,0.9
+22724769,3.0,3,3,False,Kuta,,-8.686922217,115.1734633,1.0,Cosmopolitan Seminyak 3 Bedroom 6 Guest,Seminyak,False,6,67,nightly,11,False,0,private_room,1,,False,1.0
+22411393,2.0,2,2,False,Kuta,"en,id",-8.696050275,115.167205,1.0,"PERFECT Seminyak Holiday villa, 5min walk to beach",Seminyak,False,6,242,nightly,11,False,0,entire_home,1,,False,1.0
+1467375,1.0,1,1,False,Temukus-Lovina Beach,en,-8.175807156,115.0032057,1.0,Pondok Lovina Homestay and Villa,Lovina,False,2,41,nightly,3,False,4,private_room,1,4.5,False,0.8
+20004772,1.0,1,2,False,Kecamatan Klungkung,"en,id,ja,ms",-8.708899,115.47467,1.0,Deluxe Twin Poolside,Nusa Penida,False,2,60,nightly,3,False,0,private_room,1,,False,1.0
+410348,2.0,2,2,False,Seminyak,"de,en",-8.679333269,115.1596982,0.7,Relaxing villa near the beach,Seminyak,False,4,133,nightly,11,False,53,entire_home,1,4.5,False,0.85
+5687039,2.0,2,2,False,"Manggis, Karangasem",en,-8.506724174,115.5603328,0.73,Bayshore Residence Villa-Candidasa ,Candidasa,False,4,175,nightly,11,False,0,entire_home,1,,False,0.91
+8974545,3.0,3,4,False,Kuta,"en,id",-8.692127394,115.1664123,0.9,"3 BR Seminyak Central, Large Garden Pool Villa",Seminyak,False,6,242,nightly,11,False,0,entire_home,1,,False,1.0
+6349018,4.0,4,4,False,Kuta Utara,"en,fr",-8.683987,115.159767,1.0,4BR Villa & pool in Seminyak Oberoi,Seminyak,False,8,330,nightly,11,False,12,entire_home,1,5.0,False,1.0
+21413911,2.0,2,2,False,Kuta,,-8.690096127,115.1632057,0.9,Villa Lum 700m from Seminyak Beach,Seminyak,False,6,165,nightly,11,False,0,entire_home,1,,False,1.0
+18015699,3.0,3,3,False,Kuta Utara,,-8.657457193,115.1332771,1.0,Three bedrooms' private villa●By Sila Dharma,Canggu,False,6,320,nightly,11,False,0,private_room,1,,False,1.0
+7778468,1.0,1,1,False,Ubud,"en,es,fr,id",-8.511445,115.27317,1.0,Room in the rice fields,Ubud,False,4,31,nightly,3,False,152,private_room,7,4.5,False,1.0
+15834914,3.0,3,5,False,Kuta Utara,,-8.666087517,115.1446584,0.95,"3 MIN WALK TO BEACH & FINS, 3Bed Beach Villa",Canggu,False,8,139,nightly,2,False,43,entire_home,1,5.0,True,1.0
+7652622,2.5,3,3,False,South Denpasar,"en,id,ja,ms",-8.701991,115.253189,0.9,Modern Design 3 BDRM Villa Tirta B in Sanur_PROMO,Sanur,False,6,161,nightly,11,False,18,entire_home,1,4.5,False,0.95
+23412843,1.0,1,1,False,Abiansemal,"en,id",-8.523138141,115.2302052,1.0,Ayung river view,Bali,True,2,374,nightly,11,False,0,private_room,1,,False,1.0
+21100882,2.0,1,1,False,Nusapenida,en,-8.683832926,115.5351963,1.0,Nyuh Bengkok Tree House #8,Nusa Penida,False,2,19,nightly,6,False,0,private_room,1,,False,1.0
+17850658,7.0,7,7,False,Kuta Utara,"en,fr,id",-8.669053354,115.1599824,0.9,Amazing 2 Villa 7BR Private Modern Villa in Umalas,North Kuta,False,14,377,nightly,11,False,1,entire_home,1,,False,1.0
+23082688,1.0,1,1,False,Kuta,"en,id",-8.729660676,115.1708682,0.8,one bedroom villa with private pool in kuta,Kuta Village,True,2,64,nightly,11,False,0,entire_home,1,,False,0.95
+13017684,1.0,1,1,False,Kuta Utara,"en,fr,id",-8.631809593,115.1661755,1.0,Charming Tropical Private Ricefield View  Jogglo#3,North Kuta,False,2,41,nightly,2,False,33,entire_home,1,4.5,False,1.0
+942803,3.0,4,5,False,Denpasar,"en,fr,id",-8.633506019,115.1331946,0.64,Bali paradise 4br Villa in Changgu,Canggu,False,8,288,nightly,11,False,19,entire_home,1,5.0,False,0.82
+13400483,3.0,3,3,False,Denpasar Selatan,,-8.699838374,115.2546623,1.0,Luxuriously designed 3-bedroom haven in Bali,Sanur,False,6,232,nightly,11,False,0,entire_home,1,,False,1.0
+16666307,1.5,1,1,False,Ubud,,-8.509439872,115.2700798,1.0,Nyoman Warta ( Delicious breakfast and cozy room),Ubud,False,2,15,nightly,3,False,12,private_room,1,5.0,True,0.89
+21804074,2.0,2,2,False,Kecamatan Buleleng,id,-8.162300779,115.02357,1.0,Family Room in a Beach Front Bungalow @Lovina,Lovina,False,4,59,nightly,38,False,2,private_room,1,,False,1.0
+23064345,3.0,3,3,False,Kuta Utara,"en,id",-8.662329214,115.137146,1.0,"Tamantis 3,3Bed Villa Near Finns Beach Club,Berawa",Canggu,False,6,240,nightly,11,False,0,entire_home,1,,False,1.0
+15759276,1.0,1,1,False,South Kuta,,-8.790169,115.127174,1.0,Garden side Bungalow sebelas BB,Bali,False,3,119,nightly,38,False,6,entire_home,1,5.0,False,1.0
+769859,2.0,2,2,False,Kuta,"en,fr,id",-8.692843,115.16964,1.0,Elegant & Modern 2 bd villa central Seminyak!,Seminyak,False,4,148,nightly,11,False,68,entire_home,1,4.5,False,1.0
+1607177,2.0,1,2,False,Ubud,,-8.485468261,115.2644364,0.85,villa metimpal,Ubud,False,4,206,nightly,11,False,0,private_room,1,,False,0.9
+16244667,4.0,3,4,False,Ubud,"en,id",-8.506125215,115.2483923,0.67,New 3BR family villa - trampoline + spa!,Ubud,False,7,232,nightly,2,False,13,entire_home,1,5.0,False,0.85
+2447483,4.0,5,5,False,Kuta,"de,en,fr,id",-8.686378,115.165466,0.5,Paradise in central Seminyak,Seminyak,False,10,494,nightly,2,False,48,entire_home,1,5.0,False,0.85
+12996050,2.0,2,2,False,Ubud,"en,id",-8.512778385,115.2549484,0.64,Private House with Pool in Ubud,Ubud,False,4,90,nightly,2,False,17,entire_home,1,5.0,True,0.9
+12259393,2.0,2,2,False,Kuta,"en,id",-8.701831728,115.1714731,1.0,"Open-Air 2, 2 Bedroom Villa in Legian",Legian,False,4,206,nightly,11,False,0,entire_home,1,,False,1.0
+22202354,2.0,2,5,False,Kuta Utara,"en,es,fr",-8.671759767,115.165357,1.0,"★PROMO LAUNCH★ LUXURY VILLA quiet street, Seminyak",North Kuta,False,6,89,nightly,11,False,13,entire_home,1,5.0,False,1.0
+5151243,4.5,5,13,False,Tabanan,"en,es,fr,it",-8.521689949,114.9898173,1.0,The Cove Bali - Beachfront Villa with Private Chef,Bali,False,13,798,nightly,11,False,3,entire_home,1,5.0,False,1.0
+18866424,1.0,1,1,False,Kuta,"en,id",-8.715055206,115.1682597,1.0,"Perfect Place to Stay in Kuta, 1CD",Kuta Village,False,3,68,nightly,47,False,3,private_room,1,4.5,False,1.0
+6939204,2.0,2,2,False,Ubud,,-8.501696,115.27359,1.0,VILLA GUSKU 2 Bedroom villa,Ubud,False,4,195,nightly,11,False,17,entire_home,1,5.0,False,1.0
+16195157,4.0,4,4,False,Kuta,"en,id",-8.694952653,115.1683328,1.0,"Unique Tropical Paradise 4 Bed Villa, Seminyak""",Seminyak,False,8,366,nightly,11,False,0,entire_home,1,,False,1.0
+9761363,4.5,3,7,False,Denpasar Timur,,-8.658299925,115.2562668,0.8,"SEAVIEW VILLA SANUR BALI, INDONESIA",Denpasar,False,8,81,nightly,11,False,19,entire_home,1,4.5,False,0.95
+21256892,6.0,6,10,False,Selemadeg Barat,,-8.496685234,114.9596728,0.9,Ocean view luxury  - Balian Prana lodge,Bali,False,13,824,nightly,11,False,0,entire_home,1,,True,0.95
+20961006,1.0,1,2,False,Kuta,,-8.696105248,115.1755359,0.8,Great Value-Seminyak Loft Room-- Up to 50% off !,Legian,False,3,30,nightly,35,False,2,entire_home,1,,False,1.0
+24049950,3.0,3,3,False,Sukawati,"en,id",-8.542239786,115.2838496,1.0,Tranquil - 3 BR private pool near ubud #,Ubud,True,6,131,nightly,11,False,0,entire_home,1,,False,0.95
+4449779,2.0,2,2,False,Sanur,"en,es,id,it",-8.708451341,115.2534191,0.8,Luxury 2 Beds Villa by the beach,Sanur,False,4,124,nightly,11,False,3,entire_home,1,4.0,False,0.95
+12170126,7.0,6,16,False,Kuta,en,-8.765143061,115.1693488,0.5,Jimbaran Beach LUXURY VILLA S2S,Jimbaran,False,16,309,nightly,11,False,1,entire_home,1,,False,0.75
+16581264,1.0,1,1,False,Kintamani,"en,id,ms",-8.284882869,115.3474326,0.5,Oemah Me Su,Kintamani,False,2,26,nightly,40,False,2,entire_home,1,,False,0.75
+16964069,1.0,1,1,False,Kecamatan Buleleng,,-8.160504993,115.0274846,1.0,"Puri Manik Sari #3, Double Bed w/Fan @Lovina Cnter",Lovina,False,2,18,nightly,3,False,11,private_room,1,4.0,False,0.89
+6789959,1.0,2,3,False,Seminyak,"en,fr",-8.690206275,115.1656209,0.7,Flower Gang Villa,Seminyak,False,4,37,nightly,2,False,77,entire_home,1,4.5,False,1.0
+11362698,1.0,1,1,False,Abang,en,-8.350397039,115.6820816,0.8,"LILY AMED BEACH BUNGALOWS, BALI.",Amed,False,1,47,nightly,3,False,0,private_room,1,,False,0.92
+23259531,4.0,3,4,False,Kuta Utara,,-8.663704305,115.1694747,0.85,"Private Villa Laila 3BR Seminyak, Kuta Utara",North Kuta,True,6,41,nightly,2,False,1,private_room,1,,False,0.9
+2397025,2.0,3,5,False,South Kuta,"en,fr",-8.80556864,115.1116368,0.7,180˚ Ocean View Hidden Beach House,South Kuta/Bukit Peninsula,False,6,190,nightly,2,False,37,entire_home,1,4.5,False,0.95
+19350041,3.0,2,2,False,Kuta,"de,en,es,fr,id,zh",-8.693665663,115.1786802,0.75,Villa Rahayu,Seminyak,False,4,67,nightly,11,False,26,entire_home,1,5.0,True,0.85
+18634164,2.0,2,2,False,Baturiti,,-8.273633739,115.1650033,0.51,Luxury Villa With LakeView 2BR,Bedugul,False,4,345,nightly,11,False,2,private_room,1,,False,0.79
+22942289,1.5,1,2,False,Kuta,"en,it",-8.767178823,115.1704939,1.0,Gorgeous Jimbaran Bay 1 Bedroom Villa,Jimbaran,False,2,134,nightly,11,False,1,entire_home,1,,False,1.0
+16678857,1.0,1,1,False,Ubud,,-8.501947773,115.2641918,0.9,SHINDU ROOM 5,Ubud,False,2,10,nightly,3,False,0,private_room,1,,True,0.97
+20271622,1.0,1,1,False,Nusapenida,,-8.68996104,115.4880025,1.0,Sri House,Nusa Penida,False,2,18,nightly,2,False,11,entire_home,1,4.5,False,1.0
+18617275,9.0,9,9,False,Kabupaten Badung,,-8.681249681,115.155279,1.0,❤ Oberoi Exquisite - 9 BDRMS / 2 POOLS in Seminyak,Seminyak,False,16,541,nightly,11,False,1,entire_home,1,,False,1.0
+13625687,4.0,4,7,False,Kuta,"en,id",-8.687905758,115.1636437,1.0,Villa Odyssey 4br Luxury Private Modern Seminyak,Seminyak,False,10,531,nightly,11,False,30,entire_home,1,5.0,True,1.0
+11832464,4.5,5,6,False,Ubud,,-8.54656071,115.2765421,1.0,French Farm House (see my other 5* rating villa),Bali,False,9,281,nightly,11,False,5,entire_home,1,5.0,False,1.0
+11739946,2.0,2,2,False,Kalibukbuk,,-8.158634,115.027176,1.0,Lovina luxury 2 bedroom pool villas Villa Teman,Lovina,False,4,179,nightly,11,False,3,entire_home,1,4.5,False,1.0
+23870312,1.0,0,1,False,Kuta,,-8.71707026,115.1822737,1.0,Tank in the room +Bfast+Pickup+Minibar,Kuta Village,True,4,95,nightly,43,False,0,private_room,1,,False,1.0
+4209751,4.0,4,4,False,Seminyak,,-8.682905925,115.1617242,1.0,❤ SUPERB 4BR & POOL IN SEMINYAK | STAFF | 10 PAX,Seminyak,False,10,206,nightly,11,False,81,entire_home,1,5.0,True,1.0
+21628086,1.0,1,1,False,,,-8.654211056,115.1724575,1.0,50% OFF !!! ROMANTIC PRIVATE HONEYMOON VILLA,North Kuta,False,2,82,nightly,11,False,9,entire_home,1,4.0,False,1.0
+4951824,2.0,1,2,False,Ubud ,en,-8.501115246,115.248448,0.75,2 BR Villa : Prema & Prema Sari,Ubud,False,4,258,nightly,11,False,0,private_room,1,,False,0.8
+21686499,5.5,4,6,False,Canggu Berawa,,-8.665804878,115.1389883,0.8,Incredible location Luxury Villa,Canggu,False,10,206,nightly,2,False,1,entire_home,1,,False,0.95
+16791312,1.0,1,1,False,Kuta,,-8.715178531,115.1698201,0.9,"Cozy Room Near Beachwalk Mall, Kuta 1",Kuta Village,False,3,44,nightly,47,False,0,private_room,1,,False,0.95
+17389590,4.0,4,4,False,Seminyak,"de,en,id,nl",-8.683772,115.159821,1.0,Luxury spacious villa 4 bed in centre Seminyak,Seminyak,False,10,308,nightly,11,False,57,entire_home,1,4.5,False,1.0
+21702383,3.5,3,4,False,Kuta Utara,"el,en,fr",-8.66446,115.146164,0.85,"3 Bedroom Villa with Private Pool in Canggu, Bali",Canggu,False,6,252,nightly,11,False,0,entire_home,1,,False,0.9
+21149603,2.0,2,2,False,Ubud,,-8.503430901,115.2485099,0.9,Scenic Garden PrivatePool Villa Ubud-Calm,Ubud,False,4,66,nightly,11,False,11,private_room,1,5.0,False,0.95
+22756630,4.5,4,7,False,Kuta,"en,fr,id",-8.688568,115.161118,1.0,PROMOTION! BRAND NEW LUXURY 4BR VILLA SEMINYAK,Seminyak,False,11,358,nightly,11,False,0,entire_home,1,,False,1.0
+13418870,1.0,1,1,False,Kuta Selatan,,-8.78601201,115.1932895,1.0,Majestic Alindra One Bedroom Pool Villa,Jimbaran,False,2,116,nightly,11,False,0,private_room,1,,False,1.0
+2005656,2.0,2,2,False,North Kuta,"en,id",-8.669219865,115.1732524,1.0,Luxurious Central Bali Seminyak,North Kuta,False,4,54,nightly,11,False,125,entire_home,7,4.5,False,0.86
+18313341,2.0,2,2,False,South Kuta,"el,en,es,fr,id",-8.664274674,115.1421942,1.0,"FAMILY 2-BED WOODEN POOL VILLA, NEAR BERAWA BEACH",Canggu,False,6,217,nightly,2,False,0,entire_home,1,,False,1.0
+12258259,3.0,3,3,False,Kuta,"en,id",-8.70085077,115.1699318,1.0,"Open-Air 10, 3 Bedroom Villa in Legian",Legian,False,6,262,nightly,11,False,0,entire_home,1,,False,1.0
+17962799,2.5,2,3,False,Jimbaran ,id,-8.769697048,115.1713668,0.8,Jimbaran Bay Beach Duplex Unit B,Jimbaran,False,5,81,nightly,2,False,8,entire_home,1,5.0,True,0.9
+16885137,4.5,4,0,False,Kuta Utara,,-8.683833283,115.1703414,1.0,Modern villa 4 BR large pool and garden Seminyak,Seminyak,False,10,338,nightly,11,False,40,entire_home,1,5.0,True,1.0
+21267116,2.0,3,3,False,Kuta Selatan,,-8.82213,115.15818,1.0,PROMO New 3 bedrooms villa next to the beach,South Kuta/Bukit Peninsula,False,8,144,nightly,11,False,1,entire_home,1,,False,1.0
+8391301,2.0,2,2,False,Ubud,"en,id,ja",-8.508652441,115.2752765,0.7,Healing House w/Pool and Rice Field,Ubud,False,4,92,nightly,2,False,93,entire_home,1,5.0,True,0.9
+7282207,1.0,1,1,False,seminyak,"en,fr,id",-8.684018314,115.1688185,1.0,Paradise of traveller,Seminyak,False,2,16,nightly,11,False,132,private_room,1,4.5,False,0.9
+20133709,1.0,1,2,False,Karangasem,"en,id",-8.344898437,115.6720172,1.0,Family spaces room,Amed,False,3,41,nightly,3,False,0,private_room,1,,False,1.0
+19468251,5.0,5,6,False,Kuta,"en,ru",-8.703711679,115.1734106,0.85,Villa Chunga-Changa Kuta,Legian,False,10,217,nightly,11,False,10,entire_home,1,5.0,False,0.95
+16343491,1.0,1,1,False,Ubud,,-8.505316257,115.267067,0.8,KUBU TAMAN - Cozy and Affordable Room UBUD,Ubud,False,2,21,nightly,3,False,50,private_room,1,5.0,False,0.9
+21885949,4.0,4,4,False,Kuta Utara,,-8.650792557,115.1503628,1.0,Citrus Tree Villas - Tulip,Canggu,False,8,253,nightly,11,False,0,entire_home,1,,False,1.0
+18979918,1.0,1,2,False,denpasar,id,-8.249754891,115.3994142,1.0,Bali Puri Bening Lake front Hotel (standar),Kintamani,False,4,34,nightly,42,False,1,private_room,1,,False,1.0
+19275485,1.0,1,1,False,Kuta Selatan,"en,id,ms",-8.796329872,115.2146435,0.9,Cheap Room in Nusa Dua,South Kuta/Bukit Peninsula,False,2,26,nightly,40,False,0,private_room,1,,False,0.95
+16625343,3.0,3,3,False,Kuta,"en,fr",-8.689049,115.168457,0.82,Stunning Villa 3 rooms - Center of Seminyak -,Seminyak,False,6,176,nightly,11,False,16,entire_home,1,5.0,True,0.97
+15923971,3.5,3,3,False,Kuta Selatan,,-8.807314492,115.1645047,0.95,TripleFin Villa By Nida,South Kuta/Bukit Peninsula,False,6,37,nightly,11,False,1,entire_home,1,,False,1.0
+19350094,1.0,1,1,False,Ubud,"de,en,fr,hi,id,nl",-8.506644451,115.2421279,1.0,The Tropical Romance Suite@Sayan Terrace,Ubud,False,2,77,nightly,11,False,31,entire_home,1,4.5,False,1.0
+23409003,1.0,1,1,False,Nusapenida,"en,id",-8.686045199,115.5788881,1.0,The Mèl  Huts,Nusa Penida,True,2,39,nightly,43,False,1,private_room,1,,False,1.0
+13219436,8.0,9,9,False,Kuta,en,-8.695757024,115.1706582,1.0,Tropical 9 BR Villa can walk to Seminyak Beach,Seminyak,False,16,788,nightly,11,False,0,entire_home,1,,False,1.0
+16445268,3.0,3,3,False,Kuta Selatan,,-8.838783092,115.1644081,1.0,Beautiful and modern 3BR Villa near Pandawa Beach!,South Kuta/Bukit Peninsula,False,6,350,nightly,11,False,0,entire_home,1,,True,1.0
+14380187,2.0,2,2,False,Sanur,"en,fr,id",-8.708327877,115.248495,0.5,Modern Balinese house by Mertasari beach,Sanur,False,4,71,nightly,2,False,0,entire_home,1,,False,0.8
+21403395,3.0,4,4,False,Kabupaten Buleleng,,-8.181954402,114.9812738,1.0,Villa Branie Private LUXURY BEACH FRONT Villa,Bali,False,8,159,nightly,11,False,4,entire_home,1,4.0,True,0.83
+14594665,3.0,3,3,False,Kuta Utara,,-8.684819445,115.1692256,1.0,Villa MARULA au calme à 5 mns  centre de SEMINYAK,Seminyak,False,8,190,nightly,11,False,0,entire_home,1,,False,1.0
+11521490,1.0,1,1,False,Lembongan,"en,id",-8.672600763,115.4482556,0.85,Beach view ! Balinese Wooden Hut,Nusa Lembongan/Nusa Ceningan,False,2,50,nightly,24,False,55,entire_home,1,4.5,False,0.88
+21612218,3.0,3,3,False,Kuta,"en,id",-8.713944038,115.1749981,1.0,Villa Amaya 3BR Family Friendly Near Legian Beach,Kuta Village,False,6,402,nightly,11,False,0,entire_home,1,,False,1.0
+6367327,2.0,2,2,False,Legian,,-8.706389819,115.1766903,0.63,"Ab Stunning Villa Legian, BALI",Legian,False,4,95,nightly,11,False,24,entire_home,1,4.5,False,0.82
+21553891,5.0,5,5,False,Canggu,"en,fr,id,tl,zh",-8.668069651,115.1449042,1.0,Antique grandeur beachside Villa Zelie - an elite haven 5BR in Canggu,Canggu,False,10,1428,nightly,11,False,0,entire_home,1,,False,1.0
+16340347,3.0,3,3,False,South Kuta,,-8.770460282,115.2230586,0.85,Grand Mirage Resort & Thalasso - 3 Bedroom Villa,South Kuta/Bukit Peninsula,False,8,742,nightly,11,False,0,entire_home,1,,False,0.9
+6079306,1.0,1,1,False,Sanur,"en,id,ms",-8.69691968,115.2637593,1.0,Bali house 7 minutes walk to beach,Sanur,False,2,48,nightly,38,False,4,entire_home,1,4.0,False,1.0
+22329090,2.0,2,2,False,Kuta,"en,id,ms",-8.70084,115.175652,0.8,Devata Suite 2 BR,Legian,False,6,90,nightly,43,False,0,private_room,1,,False,0.9
+17306212,2.0,2,2,False,Kuta Utara,"de,en,id,nl",-8.681799534,115.1585179,1.0,Villa Alliv 2BR Utopia in the heart of Seminyak,Seminyak,False,4,182,nightly,11,False,3,entire_home,1,4.0,True,1.0
+1060366,4.5,4,6,False,Seminyak,en,-8.684883,115.162971,0.8,Stunning Villa Rumi Seminyak 4 BDR,Seminyak,False,8,365,nightly,11,False,69,entire_home,1,4.5,False,0.9
+20394398,2.0,4,4,False,Kuta,"en,id",-8.726350734,115.1758569,0.75,Superior Room in Kuta Beach Bali Sleep 6,Kuta Village,False,6,93,nightly,3,False,0,private_room,1,,False,0.85
+21915814,3.0,3,3,False,Sanur-Ketewel,"en,fr,id,tl,zh",-8.631288641,115.2974187,1.0,Traditional touch beachfront Villa Maya - an elite haven 3BR in Sanur-Ketewel,Bali,False,6,608,nightly,11,False,0,entire_home,1,,False,1.0
+21599528,4.0,4,4,False,Seminyak,"en,fr,id,tl,zh",-8.676808621,115.1512249,1.0,Designer chic urban Sayang d'Amour - an elite haven 4BR in Seminyak,Seminyak,True,8,1142,nightly,11,False,0,entire_home,1,,False,1.0
+8327705,1.0,1,1,False,Ubud,"en,id",-8.518560654,115.2596145,0.9,Deluxe room Umaya,Ubud,False,2,45,nightly,2,False,24,entire_home,1,4.5,False,0.95
+24104650,6.0,6,6,False,Kuta,"en,id,ja",-8.68601,115.174118,1.0,"HIDDEN OASIS Villas 6BR & 2 POOLS, Seminyak, Bali",Seminyak,True,12,371,nightly,11,False,0,entire_home,1,,False,1.0
+17691713,1.0,1,1,False,Kuta,"en,id",-8.708058,115.170525,0.92,Adys Inn - Boutique Hotel near Legian Beach #2,Legian,False,2,19,nightly,43,False,61,private_room,1,5.0,False,0.95
+15537978,2.0,2,5,False,South Kuta,,-8.762875288,115.2172305,1.0,"Five star, seven day getaway-Peninsula Bay Resort",South Kuta/Bukit Peninsula,False,6,67,nightly,1,False,0,entire_home,1,,False,1.0
+23295540,3.0,3,4,False,Kuta Utara,"en,es,it",-8.655737656,115.1533878,0.6,NEW Exotic Design Villa - Perfect Location,North Kuta,True,6,192,nightly,11,False,1,entire_home,1,,False,0.8
+21865221,4.0,4,4,False,Bali,"en,fr,id",-8.67264171,115.1603869,1.0,Villa Améthyste 4 bedrooms in Seminyak,North Kuta,False,8,354,nightly,11,False,1,entire_home,1,,False,1.0
+21298755,1.0,1,1,False,Kuta,,-8.69108902,115.1622882,1.0,Cheap Room In the Villa,Seminyak,False,2,10,nightly,2,False,9,private_room,1,4.0,False,1.0
+18336467,2.5,2,2,False,Kuta,"en,ru",-8.68753148,115.158672,0.8,"Villa Evelina,150m to Kudeta Beach Club Seminyak",Seminyak,False,4,196,nightly,11,False,51,entire_home,1,4.5,True,0.95
+18144541,1.0,1,2,False,Denpasar Selatan,,-8.693431,115.264679,1.0,Rumah By The Sea Sanur/Master Suite,Sanur,False,3,57,nightly,2,False,28,private_room,1,5.0,True,0.83
+20461432,3.0,3,3,False,Kabupaten Badung,"en,id",-8.786561572,115.1643268,0.9,An Artistic CASA VILLA JIMBARAN - 3 Bedrooms,Jimbaran,False,6,247,nightly,11,False,4,entire_home,1,5.0,False,0.95
+20732722,1.0,1,1,False,Kuta Utara,,-8.654892733,115.1489674,0.85,One Bedroom Villas Canggu,Canggu,False,2,85,nightly,11,False,0,private_room,1,,False,0.95
+15017666,3.0,3,3,False,Kuta Selatan,"en,id",-8.82696629,115.1838324,1.0,3 Bedroom  Hill Villas Nusa Dua,South Kuta/Bukit Peninsula,False,5,194,nightly,11,False,0,entire_home,1,,False,1.0
+22426018,2.0,2,2,False,Kuta,"en,fr,it",-8.706848173,115.1755025,1.0,Two Bed seminyak  Private Pool River Front,Legian,False,6,227,nightly,11,False,2,entire_home,1,,False,1.0
+18241531,4.0,4,4,False,Ubud,"en,id,ms",-8.491035886,115.2644008,0.85,"4-Individual Suites, Best View @ Atta Mesari Villa",Ubud,False,8,408,nightly,43,False,0,private_room,1,,False,0.9
+21233823,4.0,4,4,False,Kuta,"en,id",-8.684308412,115.1620983,1.0,Villa Denoya - 4BR in Central Seminyak,Seminyak,False,8,299,nightly,11,False,0,entire_home,1,,False,1.0
+19166743,1.0,1,1,False,Kuta Selatan,"en,id",-8.803708714,115.1509759,0.8,One luxury bed room at jimbaran,Jimbaran,False,2,101,nightly,11,False,0,private_room,1,,False,0.9
+330956,1.0,1,1,False,Kota Denpasar,"en,id",-8.69540001,115.2623359,0.9,Spacious Good energy home in Sanur,Sanur,False,3,28,nightly,40,False,79,private_room,1,5.0,True,0.95
+6706685,6.0,6,6,False,Canggu,"cs,en",-8.6601417,115.1330823,1.0,"The Villas, just 200m from the beach!",Canggu,False,15,355,nightly,11,False,11,entire_home,1,5.0,True,1.0
+20072550,3.0,4,6,True,Kaliasem,,-8.178298826,115.0319976,0.9,VillaBoutiq.  A Private Luxury Lovina Residence.,Bali,False,8,106,nightly,11,False,4,entire_home,1,5.0,False,0.95
+14950909,2.0,2,2,False,"Bali, ID",en,-8.655429141,115.1503538,1.0,Luxurious Private Modern 2brm Villa,North Kuta,False,4,124,nightly,11,False,12,entire_home,1,4.5,False,1.0
+4219857,4.0,4,4,False,"North Kuta, kerobokan",,-8.669373646,115.173927,0.9,Villa Marjens 2 Seminyak area Bali,North Kuta,False,8,99,nightly,11,False,97,entire_home,1,4.5,False,0.95
+1764558,2.5,4,4,False,Kuta,"en,fr",-8.666973,115.159134,0.9,☆ Rustic Charm With a Modern Twist 1 + Breakfast ☆,North Kuta,False,8,319,nightly,11,False,21,entire_home,1,5.0,True,1.0
+773249,2.5,2,2,False,Kuta,"en,id",-8.663194738,115.1617486,1.0,Villa Sin Sin - Artistic Luxury 2 BR Villa,North Kuta,False,4,464,nightly,11,False,2,entire_home,1,,False,1.0
+17454389,2.0,2,2,False,Kuta Utara,"en,id",-8.671215855,115.1546052,0.85,Modern & Spacious - Short Walk to Beach/Shops/Food,North Kuta,False,4,106,nightly,11,False,59,entire_home,1,5.0,False,0.9
+18569052,7.0,7,7,False,Kuta Utara,"en,id",-8.648963498,115.1681371,1.0,"Marika Sawah2, 7 Bedroom Villa, Canggu",North Kuta,False,14,641,nightly,11,False,0,entire_home,1,,False,1.0
+20081896,1.0,1,1,False,Denpasar Selatan,"en,id",-8.680568632,115.2365899,0.93,My King size bed - Nice room in bali,Denpasar,False,2,10,nightly,2,False,33,private_room,1,5.0,False,0.95
+9055491,1.0,1,1,False,Kuta Utara,,-8.647720132,115.1366993,1.0,Samadi villas,Canggu,False,2,124,nightly,38,False,0,private_room,1,,False,1.0
+19725684,4.5,4,4,False,Kuta Selatan,"en,id",-8.80809411,115.1584255,1.0,4 BR Elegant Luxury Private Pool Villa Jimbaran,South Kuta/Bukit Peninsula,False,8,407,nightly,11,False,0,entire_home,1,,False,1.0
+896884,1.0,1,1,False,Kuta Utara,"en,id,ja",-8.678397963,115.1757897,0.7,Balinese traditional barn house,North Kuta,False,2,26,nightly,40,False,125,entire_home,3,5.0,True,0.9
+19297551,1.0,1,1,False,Karangasem Sub-District,"de,en,id",-8.325537083,115.6298093,1.0,"Balila beach resort, Jungle room with VIEW",Amed,False,2,48,nightly,38,False,1,private_room,1,,False,0.8
+17369514,2.5,2,2,False,Kuta Utara,en,-8.674866069,115.1732904,1.0,Beautiful Private Villa - Seminyak,North Kuta,False,5,99,nightly,11,False,1,entire_home,1,,False,1.0
+15365515,1.0,1,1,False,Bali,,-8.796466905,115.1644896,1.0,Cozy Room with flexible Price!!,Jimbaran,False,2,62,nightly,1,False,0,private_room,1,,False,1.0
+21467225,3.0,3,3,False,Kuta Utara,"en,id,nl",-8.660910039,115.1480312,0.93,Colonial pool villa in brawa canggu,Canggu,False,6,142,nightly,11,False,3,entire_home,1,5.0,False,0.95
+19416330,1.0,1,1,False,Kuta Selatan,"en,id",-8.768752509,115.2228036,1.0,Brand New Beach Front Villas at Nusa Dua,South Kuta/Bukit Peninsula,False,2,155,nightly,11,False,0,entire_home,1,,False,1.0
+16899826,3.0,3,4,False,Kuta,"en,id",-8.694812,115.164116,0.9,"Stylist Cozy Villa near beach, shops & restaurants",Seminyak,False,7,159,nightly,11,False,28,entire_home,1,4.5,False,0.95
+13849149,1.0,1,1,False,Kuta,,-8.711706636,115.1712207,1.0,Legian Budget Hotel @ Sayang Maha Mertha Hotel,Legian,False,2,10,nightly,3,False,14,private_room,1,4.0,False,0.88
+21915742,3.0,3,3,False,Seseh-Tanah Lot,"en,fr,id,tl,zh",-8.639951021,115.1016576,1.0,Traditional touch beachside Villa Maridadi - an elite haven 3BR in Seseh-Tanah Lot,Bali,False,6,739,nightly,11,False,0,entire_home,1,,False,1.0
+19754230,1.0,1,2,False,Kuta Utara,"en,id,ja",-8.64895801,115.1373032,1.0,Tranquil Comfortable Room in Canggu Rice Fields #7,Canggu,False,3,28,nightly,47,False,3,private_room,1,4.5,False,1.0
+3426650,2.0,2,2,False,Pandawa Beach,"en,fr,id,ja,ms",-8.843584,115.184212,0.9,Bali Hidden Oceanview Villa,South Kuta/Bukit Peninsula,False,4,686,nightly,11,False,1,entire_home,1,,False,0.95
+21234688,3.0,3,3,False,Kuta Utara,"en,id",-8.65427332,115.1536349,1.0,"Stylish Beautiful 1, Private 3 Bed Villa, Umalas;",North Kuta,False,6,162,nightly,11,False,0,entire_home,1,,False,1.0
+14697553,6.0,6,8,False,Kuta Utara,"en,id,pt,zh",-8.655226627,115.1352885,0.7,Bali Village Villa w/ rice paddies by Beach 6BR,Canggu,False,12,381,nightly,11,False,4,entire_home,1,4.5,False,0.85
+5290753,3.0,3,3,False,"Lembongan, Bali, Indonesia","en,id,ko,ms",-8.686488,115.428505,1.0,THREE BEDROOMS RELAX SLEEP DREAM SWIM BEACH FRONT,Nusa Lembongan/Nusa Ceningan,False,6,75,nightly,11,False,2,private_room,1,,False,1.0
+18951950,3.5,3,0,False,Kuta Selatan,,-8.786760738,115.1632735,0.85,"Sunset Villa Arona, bedroom #3 - Jimbaran Bay view",Jimbaran,False,3,97,nightly,11,False,17,private_room,1,5.0,True,0.9
+12450048,1.0,1,1,False,South Kuta,"en,id,ja,zh",-8.816119127,115.0973261,1.0,Sunny Surf Cabins between Awesome Beaches,South Kuta/Bukit Peninsula,False,2,41,nightly,3,False,79,private_room,1,4.5,False,1.0
+20112700,1.0,1,1,False,Sanur,"en,id",-8.705775143,115.2488422,0.91,Sanur - Private Room - Pool - 10min walk to beach!,Sanur,False,2,21,nightly,2,False,25,private_room,1,5.0,True,0.94
+13606074,1.0,1,1,False,Kuta,"en,it,pt",-8.696424607,115.1695736,0.9,room 2  villa ombak 2  Double Six Seminyak,Seminyak,False,2,15,nightly,11,False,63,private_room,1,4.5,False,1.0
+18602379,4.0,6,9,False,Kuta,"en,id,it",-8.687545182,115.1690048,1.0,"Minggu Villas 1AB,Seminyak,6BR",Seminyak,False,12,256,nightly,11,False,3,entire_home,1,5.0,True,1.0
+23930364,1.0,1,1,False,Kuta,,-8.760726889,115.1769769,0.9,Uluwatu Bali Traditional Style House 4,Jimbaran,True,1,32,nightly,24,False,0,entire_home,1,,False,0.95
+16450060,1.0,1,2,False,Ubud,"en,id,ru",-8.54762,115.261658,0.8,The art apartment with a pool and rice fields view,Bali,False,3,26,nightly,1,False,46,private_room,1,4.5,False,0.9
+3105183,5.5,5,0,False,Badung,,-8.682408168,115.1590177,1.0,Villa Suar 2 - Luxury 5 Bedroom Pool Villa,Seminyak,False,14,773,nightly,11,False,2,entire_home,1,,True,1.0
+23883756,5.0,5,5,False,Kuta Selatan,"en,id,ja",-8.78457,115.16835,1.0,"Five Bedroom Jimbaran Hidden Paradise Villa, Bali",Jimbaran,True,10,309,nightly,11,False,0,entire_home,1,,False,1.0
+17531027,8.0,8,8,False,,,-8.708832,115.18605,1.0,Hidden 8 BR Budget at Kuta,Denpasar,False,16,213,nightly,3,False,0,private_room,1,,False,1.0
+312739,2.0,2,2,False,Tabanan,"en,id",-8.50402197,114.9680893,0.85,BEACHFRONT Pool Villa @ Balian Beach,Bali,False,4,148,nightly,2,False,119,entire_home,7,4.5,True,0.9
+1055767,3.0,3,3,False,Kuta,"en,fr",-8.653093193,115.1551572,0.7,Lux et spacieuse villa indonésienne,North Kuta,False,6,209,nightly,11,False,3,entire_home,1,5.0,False,1.0
+21648540,9.5,9,9,False,Kuta Utara,,-8.653580789,115.1555695,1.0,9BR (18 Pax) Luxury Private Pool Villa Bali,North Kuta,False,16,567,nightly,11,False,0,entire_home,1,,False,1.0
+17440158,1.0,1,1,False,Ubud,,-8.513763048,115.268377,1.0,"Tebesari Satu- A/C, NEW HOUSE, PROMOTION RATE !!",Ubud,False,2,15,nightly,40,False,42,private_room,1,5.0,False,1.0
+18721398,2.0,2,3,False,Kuta,"en,id",-8.720114055,115.1691824,0.9,"Amazing Place to Stay in Kuta, KB2",Kuta Village,False,5,115,nightly,47,False,4,private_room,1,3.5,False,0.95
+19942757,1.0,1,1,False,Manggis,,-8.506483107,115.5618775,0.9,Bungalow in Candidasa,Candidasa,False,2,23,nightly,38,False,7,entire_home,1,4.5,False,0.95
+20457789,1.0,1,1,False,Ubud,,-8.50164594,115.2534996,0.85,Ubud Sky - The highest place with amazing view!!!,Ubud,False,2,29,nightly,2,False,42,private_room,1,5.0,False,0.9
+11803132,4.0,4,4,False,Kuta Utara,"de,en,fr,id",-8.663909894,115.1584507,0.9,Traditional & contemporary  - 8 people,North Kuta,False,8,196,nightly,2,False,8,entire_home,1,5.0,True,0.95
+23114363,9.0,11,11,False,Kuta Utara,"en,es,fr,id",-8.669835735,115.1466001,1.0,GRAND VILLA BY THE BEACH - BUNGA DESA ESTATE 11 BR,North Kuta,True,16,2606,nightly,11,False,0,private_room,1,,True,1.0
+22362635,3.0,3,3,False,Mengwi,"en,id",-8.620926902,115.1404634,1.0,3 BDR Private Villa Canggu Area,Bali,False,6,493,nightly,11,False,0,entire_home,1,,False,1.0
+23946627,4.0,4,4,False,Blahbatuh,"en,id",-8.610939634,115.3202634,1.0,Villa Saba - Tropical 4BR Oasis,Bali,True,8,555,nightly,11,False,0,entire_home,1,,False,1.0
+4996090,2.0,2,2,False,Ubud,,-8.51121,115.266769,1.0,DELUXE XLARGE & 2nd BEDROOM VILLA ❤️ UBUD w b/fast,Ubud,False,4,237,nightly,2,False,38,entire_home,1,5.0,True,0.96
+11857311,3.0,3,3,False,Seminyak,,-8.685023816,115.1754063,1.0,Villa Black Stone,Denpasar,False,6,403,nightly,2,False,0,entire_home,1,,False,1.0
+5906388,3.5,3,3,False,canggu,,-8.658117733,115.1430403,1.0,3BED VILLA NEAR THE BEACH WITH POOL CANGGU BERAWA,Canggu,False,6,185,nightly,11,False,29,entire_home,1,4.5,False,1.0
+2401614,3.0,3,3,False,South Kuta,,-8.794094643,115.2137511,1.0,Nusa Dua Luxury Villa (3BR),South Kuta/Bukit Peninsula,False,6,444,nightly,2,False,0,entire_home,1,,False,1.0
+5500882,1.0,1,1,False,Denpasar,"en,id",-8.697926892,115.1873351,0.9,Charming Studio in Central Point + Breakfast,Denpasar,False,2,27,nightly,1,False,85,entire_home,1,4.5,False,0.95
+21915813,3.0,3,3,False,Sanur-Ketewel,"en,fr,id,tl,zh",-8.626279006,115.3017107,1.0,Elegant simplicity beachside Bayu Gita Residence - an elite haven 3BR in Sanur-Ketewel,Bali,False,6,501,nightly,11,False,0,entire_home,1,,False,1.0
+23314326,1.0,1,1,False,Kuta,"en,es,fr,id",-8.704892778,115.1730011,1.0,One bedroom private pool romantic villa,Legian,False,2,126,nightly,11,False,5,entire_home,1,5.0,False,1.0
+875721,4.0,5,10,False,Denpasar,"en,id,ja",-8.673490453,115.2611888,1.0,Kubu Moana - Entrance to the Ocean,Denpasar,False,10,494,nightly,11,False,0,entire_home,1,,False,0.85
+19915695,3.0,3,3,False,Legian,id,-8.698687072,115.1631311,1.0,3BR Baliana Villa Legian,Legian,False,6,374,nightly,11,False,1,entire_home,1,,False,1.0
+15710019,1.0,1,1,False,Kuta,,-8.696624693,115.1748125,1.0,Deluxe Boutique Hotel-+50% off Seminyak Legian,Legian,False,3,25,nightly,43,False,22,private_room,1,4.5,False,0.95
+5103002,4.0,5,7,False,Seminyak,"en,fr",-8.694483291,115.1701363,0.85,5BR A HAVEN OF PEACE IN SEMINYAK,Seminyak,False,10,481,nightly,11,False,26,entire_home,1,5.0,False,1.0
+19202768,3.0,3,5,False,Denpasar Selatan,,-8.698626196,115.2614767,1.0,Villa Faith,Sanur,False,6,174,nightly,36,False,0,entire_home,1,,False,1.0
+21035842,1.0,1,1,False,Manggis,"en,id,ms",-8.508395666,115.5671192,0.9,Best seaside room accommodation in Candidasa Bali,Candidasa,False,3,112,nightly,43,False,0,private_room,1,,False,0.95
+18813134,3.0,4,4,False,Kuta Utara,"en,id",-8.682195,115.169197,1.0,Seminyak Value - the kids will love the bunk beds!,North Kuta,False,12,285,nightly,11,False,1,entire_home,1,,True,0.9
+709730,1.5,1,2,False,Ubud,,-8.504872403,115.2673299,0.8,The White Villas - Villa hotel in Central Ubud,Ubud,False,3,129,nightly,11,False,67,entire_home,1,5.0,False,0.85
+19555866,4.0,4,4,False,Kuta Utara,,-8.645799131,115.1626362,1.0,Aswattha Villas - 4 Bedrooms with Outdoor Pool,North Kuta,False,8,341,nightly,11,False,1,entire_home,1,,False,1.0
+17399380,4.0,4,1,False,Denpasar ,"en,id",-8.657597422,115.1317978,0.85,Luxury tropical living in Canggu  stay  8 nt free1,Canggu,False,8,206,nightly,11,False,6,entire_home,1,5.0,False,1.0
+21985725,1.0,1,1,False,Kuta,en,-8.711695226,115.1690276,1.0,1 BR Deluxe Studio @Citadines Kuta Beach Bali,Legian,False,2,74,nightly,42,False,0,private_room,1,,False,1.0
+16044973,2.0,2,2,False,Ubud,en,-8.494260104,115.2618668,1.0,LUXE Villas - Two Bedroom Emerald Villa,Ubud,False,4,805,nightly,11,False,0,entire_home,1,,False,1.0
+18569383,3.0,3,4,False,Kecamatan Gianyar,,-8.625709267,115.3002349,0.85,PURI SAANTI,Bali,False,6,642,nightly,11,False,0,private_room,1,,False,0.9
+5117886,3.0,3,3,False,Badung,,-8.682411251,115.1706417,0.92,"Modern designed, Private pool, FREE SCOOTER",North Kuta,False,6,175,nightly,11,False,17,entire_home,1,5.0,True,0.97
+16936046,2.0,2,2,False,Kuta Selatan,"en,id,ja",-8.815604634,115.1015887,1.0,"2Rooms - Homey Tropical Holiday, 5mins to Beach",South Kuta/Bukit Peninsula,False,4,70,nightly,40,False,7,private_room,1,5.0,False,1.0
+17161200,4.5,1,4,False,Denpasar Selatan,"en,id,zh",-8.707745515,115.2467874,0.9,LuoLan Manis Villa,Sanur,False,8,179,nightly,11,False,3,shared_room,1,5.0,False,0.95
+5875261,3.5,3,4,False,Kuta Utara,"en,fr",-8.672534,115.147888,0.85,Beautiful 3BR Villa between Seminyak and Canggu,North Kuta,False,6,288,nightly,11,False,16,entire_home,1,4.5,False,0.98
+2039364,1.0,1,1,False,Denpasar,"en,id",-8.710468756,115.2529056,0.85,LITTLE TREE SANUR (A),Sanur,False,2,36,nightly,2,False,107,private_room,1,4.5,False,0.9
+15330525,5.0,5,5,False,Kuta Selatan,"en,fr,nl",-8.649765557,115.1449939,1.0,Charming villa 5min from Batu Bolong Beach,Canggu,False,10,464,nightly,11,False,0,entire_home,1,,False,1.0
+6293877,1.0,1,1,False,Kuta,"en,fr,id",-8.681149,115.162201,1.0,Rooftop 1 bdr appartment w/ amazing view - Oberoi,Seminyak,False,2,109,nightly,47,False,93,entire_home,1,5.0,False,1.0
+800893,2.0,2,2,False,Kuta,"de,el,en,es,fr",-8.809992012,115.2268857,1.0,Nusa Dua Bali Lux. 2BR Hotel Suite,Nusa Dua,False,4,180,nightly,1,False,9,entire_home,1,5.0,True,1.0
+21071632,1.0,1,1,False,Ubud,"en,es,fr,id",-8.507713,115.259445,1.0,East Villa in Bali´s Iconic property,Ubud,False,2,101,nightly,11,False,31,entire_home,1,4.5,True,1.0
+9514051,5.0,7,7,False,Kuta Selatan,"en,id",-8.787307094,115.1649913,1.0,"50% off 3BR - 7BR , Villa Cara Jimbaran Ocean View",Jimbaran,False,14,309,nightly,11,False,20,entire_home,1,4.5,False,1.0
+16803356,4.5,6,3,False,Kuta Selatan,"en,id",-8.778953224,115.1830805,0.65,LUXURY 3 BEDROOM VILLA SHINTA,Jimbaran,False,6,124,nightly,11,False,0,entire_home,1,,False,0.79
+19131615,1.0,1,1,False,Kuta Selatan,,-8.817764322,115.1418083,0.8,1 BedRoom Private Pool Villa Near Uluwatu,South Kuta/Bukit Peninsula,False,2,122,nightly,11,False,0,entire_home,1,,False,0.95
+4943095,1.0,1,1,False,Kuta Utara,"de,en,id",-8.648688327,115.166396,0.8,Private Room # 2 with Balcony,North Kuta,False,2,10,nightly,53,False,14,private_room,1,5.0,False,0.9
+22930817,1.0,1,1,False,South Kuta,,-8.820068,115.090096,1.0,Nate's Place ~ Bhujangga's Uluwatu,South Kuta/Bukit Peninsula,False,2,15,nightly,2,False,6,private_room,1,5.0,False,1.0
+21915886,4.0,4,4,False,Jimbaran,"en,fr,id,tl,zh",-8.787711323,115.1638938,1.0,Modern edges seaview Villa Jamalu - an elite haven 4BR in Jimbaran,Jimbaran,False,8,750,nightly,11,False,0,entire_home,1,,False,1.0
+206920,1.0,1,1,False,Kuta,,-8.783964921,115.1631128,1.0,Jimbaran Beach Lodge with SEA VIEWS,Jimbaran,False,3,82,nightly,11,False,27,entire_home,1,5.0,False,1.0
+20237582,4.0,4,5,False,"DESA PECATU, KUTA SELATAN",,-8.817520379,115.0890459,0.8,MOONLIGHT VILLA (ULUWATU SURF SPOT),South Kuta/Bukit Peninsula,False,8,309,nightly,11,False,13,entire_home,1,5.0,True,0.95
+22470545,1.0,1,1,False,Denpasar,,-8.69102708,115.263428,1.0,Cozy Room Beachfront Buffet Breakfast Sanur Bali,Sanur,False,2,98,nightly,43,False,0,private_room,1,,False,0.89
+12529416,3.0,3,3,False,South Kuta,"en,id,ms",-8.799873914,115.2173676,0.9,Oceanview 3 BR Pool Villa on Nusa Dua Hill,South Kuta/Bukit Peninsula,False,6,124,nightly,11,False,2,entire_home,1,,False,0.95
+14057305,1.0,1,1,False,Kecamatan Buleleng,,-8.165358044,115.0126038,0.7,Seaview Apartment,Lovina,False,3,101,nightly,43,False,0,private_room,1,,False,0.85
+11282487,2.0,2,2,False,Ubud,"de,en,fr,hi,id,nl",-8.500285388,115.2431098,1.0,Two-Story Villa on  Sayan Ridge,Ubud,False,4,103,nightly,11,False,130,entire_home,1,4.5,False,1.0
+13794171,1.0,1,1,False,Nusa Penida,"en,id",-8.68729842,115.4320228,1.0,Lembongan Honeymoon Suite Bed Room,Nusa Lembongan/Nusa Ceningan,False,2,53,nightly,11,False,0,private_room,1,,False,1.0
+9888634,3.0,3,3,False,Kuta,"en,id",-8.715828807,115.1781551,0.8,Awesome 3 Bedrooms Villa #1 at Kuta,Kuta Village,False,6,187,nightly,11,False,2,entire_home,1,,False,1.0
+22706599,1.0,1,1,False,Baturiti,"en,id",-8.265795248,115.164107,1.0,CLV HOME VILLA - PRIVATE ROOM BALINESE #5,Bedugul,False,2,40,nightly,2,False,1,entire_home,1,,False,1.0
+8246560,1.0,1,1,False,Kuta Selatan,"en,id",-8.757648,115.221001,0.6,1 BR Villa at Bamboe Seaside 1A,South Kuta/Bukit Peninsula,False,2,30,nightly,3,False,1,private_room,1,,False,0.85
+17549572,3.0,3,4,False,Kuta Selatan,"en,es,fr,id,ja,ms,nl,ru,uk",-8.784117284,115.1578797,0.9,Relaxing 3BR Villa w/ BIG Pool  - 1Km to BEACH,Jimbaran,False,6,155,nightly,11,False,7,entire_home,1,4.5,False,0.97
+5242905,1.0,2,3,True,Ubud,en,-8.535941971,115.2596277,0.75,Fall in Love with Rose Moon,Ubud,False,4,143,nightly,11,False,118,entire_home,1,5.0,False,0.91
+22217254,8.0,8,8,False,Kuta Selatan,,-8.742074763,115.1800483,1.0,Eight rooms near Kuta and Airport in special price,Kuta Village,False,16,119,nightly,40,False,0,private_room,1,,False,0.9
+16192720,6.0,1,2,False,Denpasar Selatan,,-8.683609536,115.2573877,0.6,Lily's House Sanur,Sanur,False,6,80,nightly,40,False,0,private_room,1,,False,0.8
+4926203,5.0,5,5,False,Sanur-Bali ,"en,id,ja",-8.704061121,115.2532217,0.75,AYU Love&Harmony Guest House,Sanur,False,2,22,nightly,43,False,11,private_room,1,4.5,False,0.97
+15838776,3.0,3,3,False,Kuta Utara,"en,hu",-8.670697033,115.1739824,0.96,Cozy Pool&Balcony Villa Between Seminyak&Canggu,North Kuta,False,6,44,nightly,11,False,51,entire_home,1,5.0,True,0.98
+15933499,1.0,1,2,False,Abang,"de,en,fr,id,nl",-8.357954384,115.6946562,0.75,"Sea view room #2 at Bayu Cottages, Amed - Bali",Amed,False,3,16,nightly,3,False,7,private_room,1,4.5,False,0.9
+21758257,1.0,1,1,False,Kecamatan Buleleng,id,-8.160165559,115.0253503,1.0,#3 Wooden Room @Sea Breeze Lovina,Lovina,False,2,41,nightly,38,False,0,private_room,1,,False,1.0
+21014609,3.0,3,3,False,Kuta,"en,id",-8.692562246,115.1668991,1.0,"Two Storey Balinese Style 3 Bed Villa,Seminyak;",Seminyak,False,6,211,nightly,11,False,0,entire_home,1,,False,1.0
+3054057,5.5,6,7,False,jimbaran,,-8.781133151,115.165001,1.0,"Luxury Villa, 5 bdrm Jimbaran, Bali",Jimbaran,False,16,829,nightly,2,False,9,entire_home,1,5.0,False,1.0
+16881877,2.0,2,3,False,Kuta,,-8.716050544,115.1680652,0.9,A Cozy 2 Bedrooms Near Beachwalk Mall Kuta,Kuta Village,False,6,90,nightly,42,False,3,private_room,1,4.5,False,0.95
+19072512,1.0,1,1,False,Kuta Selatan,,-8.798901701,115.215114,0.64,Modern 1 BR at Nusa dua Area,South Kuta/Bukit Peninsula,False,2,31,nightly,40,False,0,private_room,1,,False,0.95
+1005594,4.5,4,6,False,Seminyak,"de,en,id",-8.67252474,115.1479682,1.0,Villa Rene - Walk to Seminyak Beach,North Kuta,False,10,384,nightly,11,False,11,entire_home,1,4.5,True,0.9
+18484110,1.0,1,2,False,Kabupaten Buleleng,,-8.166215885,115.0337146,1.0,"Comfortable, spacious bedroom in Luxury Villa",Lovina,False,2,41,nightly,3,False,2,private_room,1,,False,1.0
+21679468,4.0,4,4,False,Legian,en,-8.697638367,115.1651141,1.0,"BRAND NEW Villa Peeti, Nth Legian- 300m to beach",Legian,False,8,594,nightly,11,False,5,entire_home,1,5.0,False,1.0
+36158,2.0,2,3,False,Jimbaran,"de,en,es,fr,it",-8.768915606,115.1729937,1.0,Deluxe 2 bedroom Pool Villa,Jimbaran,False,4,216,nightly,11,False,3,entire_home,1,5.0,False,1.0
+4851559,3.0,4,8,False,Ubud,"en,fr",-8.47992142,115.262292,1.0,Luxury Villa in the ricefields Ubud,Ubud,False,8,268,nightly,2,False,26,entire_home,1,5.0,True,1.0
+16383591,3.0,3,4,False,Kuta,"en,fr,id",-8.687043579,115.1694605,1.0,Villa Anggrek 3BR Private Pool Central Seminyak,Seminyak,False,8,180,nightly,11,False,60,entire_home,1,5.0,False,1.0
+4755200,11.0,11,13,False,Bali,,-8.706735245,115.2495113,1.0,"11 BDR Estate, 5* Luxury, Walk to Beach",Sanur,False,16,1025,nightly,11,False,17,entire_home,1,5.0,False,1.0
+15305504,8.0,8,9,False,Kuta,"en,id",-8.690877961,115.1645625,0.9,8 BR / 3 VILLAS / 3 POOL / CTRL SEMINYAK / STAFF,Seminyak,False,16,592,nightly,11,False,0,entire_home,1,,False,1.0
+18898498,1.0,1,2,False,Kuta,"en,id",-8.700609796,115.1641423,0.8,bali private residence 6234,Legian,False,3,56,nightly,47,False,13,private_room,1,5.0,True,0.9
+24174106,1.0,1,1,False,Kuta Selatan,"en,id,ms",-8.812214671,115.1041119,1.0,Muso Suite with Double Mezzanine & Terrace,South Kuta/Bukit Peninsula,True,2,455,nightly,3,False,0,private_room,1,,False,1.0
+19970995,3.0,3,3,False,Kuta Selatan,"en,id,ja",-8.807034337,115.1153154,0.8,Modern Oasis at the Heart of Bingin Beach Village,South Kuta/Bukit Peninsula,False,6,149,nightly,11,False,13,entire_home,1,4.5,False,0.85
+9657781,1.0,1,1,False,Kuta,"en,id",-8.703571,115.180359,0.9,ATANAYA-Deluxe Room with Breakfast,Kuta Village,False,3,28,nightly,3,False,12,private_room,1,4.0,False,0.95
+19847746,2.0,2,2,False,Kuta,"en,fr,id",-8.687279816,115.1602561,1.0,Modern 2 bedroom private villa CENTRAL Seminyak-3,Seminyak,False,5,297,nightly,11,False,0,entire_home,1,,False,1.0
+21830214,2.0,2,2,False,Mengwi,,-8.645994,115.128464,0.85,2BR Family Villa with Huge Private Pool-Canggu,Canggu,False,4,202,nightly,11,False,1,entire_home,1,,False,0.9
+3334939,3.0,3,3,False,Kuta,"en,id",-8.669978354,115.1670216,0.6,3bedroom villas,North Kuta,False,6,175,nightly,11,False,2,entire_home,1,,False,0.6
+18228429,2.5,2,3,False,Ubud,,-8.506285776,115.278263,1.0,New:  Luxury Villa 2br -Ubud Haven,Ubud,False,4,205,nightly,11,False,1,entire_home,1,,False,1.0
+16906046,4.5,4,5,False,Kuta Utara,,-8.676733488,115.1588622,1.0,Stunning Seminyak villa beside Potato Head!!,Seminyak,False,8,283,nightly,11,False,17,entire_home,1,5.0,True,1.0
+10948631,5.5,4,4,False,SANUR,en,-8.696186,115.265862,1.0,"'SVARGA' LUXURIOUS 4 BDRMS, POOL.",Sanur,False,8,979,nightly,2,False,0,entire_home,1,,False,1.0
+15074386,1.0,1,1,False,Denpasar Selatan,en,-8.68498668,115.2630476,1.0,"""Mary Campbell"" Queen Suite Sanur; 200m to Beach",Sanur,False,2,67,nightly,11,False,25,private_room,1,5.0,True,1.0
+12799626,1.0,1,1,False,Seminyak,,-8.671499084,115.1536881,0.8,Seminyak 50% Off- Your Luxury Bali Haven Stay,North Kuta,False,2,27,nightly,43,False,96,private_room,3,4.5,False,0.95
+1662038,2.0,2,3,False,"Penestanan, Ubud,","en,id",-8.506351847,115.2534536,0.9,Villa Asri-a private escape in Ubud,Ubud,False,4,98,nightly,11,False,18,entire_home,1,5.0,False,0.95
+8692788,1.0,1,1,False,Ubud,"en,id",-8.503332368,115.2680528,1.0,★ Peaceful | Queen Room | Pool View ★,Ubud,False,2,41,nightly,11,False,32,entire_home,1,5.0,False,1.0
+16710613,3.5,3,3,False,Nusapenida,,-8.688130752,115.4308704,1.0,"The Beach Shack at Sandy Bay, Nusa Lembongan",Nusa Lembongan/Nusa Ceningan,False,6,714,nightly,11,False,1,entire_home,1,,True,1.0
+20671605,1.0,1,1,False,Nusapenida,"en,id",-8.678050096,115.4901696,1.0,Wani Bali Resort Nusa Penida,Nusa Penida,False,2,35,nightly,2,False,5,private_room,1,4.0,False,1.0
+9926451,4.0,4,4,False,Kuta Utara,"de,en,es,fr,id",-8.655998063,115.1357127,0.8,4BR Modern Villa Canggu Beach,Canggu,False,8,580,nightly,11,False,1,entire_home,1,,False,0.85
+13142726,1.0,1,1,False,Kuta Utara,"en,es",-8.643621452,115.1362949,0.8,"Bungalow2 VillaOceans.Feel at home in Canggu, Bali",Canggu,False,2,46,nightly,38,False,66,private_room,1,5.0,True,0.9
+7535052,3.0,2,2,False,Canggu,"en,fr,id",-8.653138889,115.1326894,0.9,CASA ZULU II - Private Pool Villa @ Canggu Beach,Canggu,False,4,159,nightly,11,False,25,entire_home,1,5.0,False,0.95
+17580834,2.5,2,2,False,Kuta Selatan,"en,id",-8.808279083,115.1571199,1.0,"2 BR Jimbaran Villa, Walk to GWK, Breakfast, Staff",South Kuta/Bukit Peninsula,False,4,288,nightly,11,False,0,entire_home,1,,False,1.0
+9465282,1.0,1,1,False,Denpasar Selatan,"en,fr,id",-8.691078,115.260246,1.0,Karmagali Boutique Suites beach side: Frangipani,Sanur,False,2,143,nightly,43,False,6,private_room,1,5.0,False,1.0
+17715053,1.0,1,1,False,Mengwi,,-8.61786704,115.1421012,0.8,Apartment 1 in the rice paddies,Bali,False,2,26,nightly,1,False,6,entire_home,1,5.0,True,1.0
+17525090,3.0,3,3,False,Canggu,,-8.646248311,115.1362245,0.85,New and Private - Villa Leri Canggu,Canggu,False,6,165,nightly,11,False,20,entire_home,1,5.0,False,0.95
+16743128,1.0,1,1,False,Ubud,,-8.516849614,115.2624734,1.0,Merthayasa Bungalows 2 quiet and central  room #1,Ubud,False,2,34,nightly,38,False,14,private_room,1,5.0,True,1.0
+23982584,3.0,3,3,False,Kuta,"en,id",-8.684513776,115.162111,1.0,3 BDR Villa modern style in Seminyak,Seminyak,True,6,283,nightly,11,False,0,entire_home,1,,False,1.0
+1812600,3.0,3,3,False,Seminyak,"en,fr,id",-8.695408147,115.1721329,1.0,"Villa Amsa - Walk to Shops, Restaurants, 3BR",Seminyak,False,6,233,nightly,11,False,0,entire_home,1,,False,1.0
+19933603,4.0,4,4,False,Gerokgak,,-8.144971706,114.6563974,0.8,"Garden View Villa #15, Amertha Bali Villas",Bali,False,8,536,nightly,11,False,0,entire_home,1,,True,0.85
+23506892,6.0,8,12,False,Seminyak,,-8.68554665,115.1624728,1.0,"WoW LUXURY, traditional villa complex in the heart of seminyak Oberoi beach",Seminyak,True,20,939,nightly,11,False,0,entire_home,1,,True,1.0
+21702879,5.0,5,5,False,Kuta Utara,"en,id",-8.648259257,115.167997,1.0,"Serenity River , 5 Bed Villa, feature pool, Canggu",North Kuta,False,10,515,nightly,11,False,0,entire_home,1,,False,1.0
+14323345,1.0,0,3,False,Kuta,,-8.718999824,115.1690451,0.85,AMAZING 1 BR Studio in Kuta beach,Kuta Village,False,4,187,nightly,35,False,13,entire_home,1,4.5,False,0.9
+5714255,3.0,3,4,False,Kuta,"en,fr",-8.6900145,115.1714914,0.75,Homy 3 bedrooms villa Seminyak,Seminyak,False,7,112,nightly,11,False,49,entire_home,1,4.5,True,0.85
+862185,1.0,1,1,False,Kuta,"en,id",-8.65022035,115.1676996,0.65,Balinese Villa BaBiBu - Garden Room,North Kuta,False,2,31,nightly,11,False,104,private_room,1,4.5,False,0.75
+10167526,2.0,2,3,False,Bali,,-8.640782334,115.1405553,0.9,"Secluded, Spacious 2BR Villa in Echo Beach/Canggu",Canggu,False,4,149,nightly,11,False,56,entire_home,1,4.5,False,0.95
+15504906,2.5,2,2,False,Kuta Utara,"en,id",-8.667572468,115.1448811,1.0,Book 2 BR at 4BR Private Pool Villa nr FINNS Club,Canggu,False,4,299,nightly,11,False,0,entire_home,1,,False,1.0
+1938246,3.0,3,5,False,Kuta,"en,es,fr,id,ms",-8.693277775,115.1703406,0.85,Seminyak.3 Bedrooms Villa BELHARRA,Seminyak,False,8,127,nightly,11,False,58,entire_home,1,4.5,False,0.9
+16670479,1.0,2,2,False,Kuta,,-8.690158041,115.170296,1.0,Honeymoon Package (3Days/2 Nights),Seminyak,False,4,67,nightly,2,False,0,private_room,1,,False,1.0
+21463929,3.0,1,2,False,Kuta Utara,"da,de,en,fi,id,no,ru,sv",-8.621708025,115.1759469,0.7,House of rascals,North Kuta,False,2,10,nightly,2,False,0,private_room,1,,False,0.85
+14481879,2.5,2,2,False,Kuta Selatan,"en,id",-8.806974695,115.1572251,1.0,"Book 2 BR at a 4 BR Villa, Sleeps 4, Warm Staff",South Kuta/Bukit Peninsula,False,4,288,nightly,11,False,0,entire_home,1,,False,1.0
+20506822,1.0,1,1,False,Kuta Utara,,-8.649076778,115.1386366,0.95,BALI  HOMESTAY PONDOK CANGGU,Canggu,False,2,31,nightly,1,False,11,private_room,1,4.5,False,1.0
+18051693,1.0,1,1,False,Nusapenida,"en,id",-8.669249037,115.4479463,0.9,Lembongan A-One House Hut Fan Double Room,Nusa Lembongan/Nusa Ceningan,False,2,23,nightly,2,False,10,private_room,1,4.5,False,0.95
+5088446,2.0,2,2,False,kuta,"en,fr,id",-8.707026161,115.1721914,0.75,Very spacious and well located loft,Legian,False,4,82,nightly,35,False,11,entire_home,1,5.0,False,0.97
+12388935,2.5,1,3,False,Denpasar Selatan,,-8.696054018,115.2642178,1.0,Puri Hiromi Boutique Residence,Sanur,False,4,561,nightly,3,False,0,shared_room,1,,False,1.0
+4632423,4.0,4,5,False,North Kuta,"en,es,fr,id",-8.683243,115.163643,0.85,OBEROI PRIME LOCATION HUGE GARDEN 4 BEDROOM 10PAX,Seminyak,False,10,185,nightly,11,False,34,entire_home,1,4.5,False,1.0
+16211074,5.0,4,4,False,Ubud,"en,it",-8.412293865,115.2519428,1.0,Gorgeous 4BR Villa in Ubud with spectacular view!,Bali,False,8,572,nightly,11,False,0,entire_home,1,,True,1.0
+9952522,4.0,4,5,True,South Kuta,"en,id,ja",-8.808848981,115.1169262,0.8,Simple and Luxurious modern Villa,South Kuta/Bukit Peninsula,False,9,238,nightly,11,False,25,entire_home,1,5.0,False,0.85
+15032011,1.0,1,1,True,Bali ,"en,es,fr",-8.679688887,115.1545103,0.8,"Nico Apartment, located in heart of Seminyak",Seminyak,False,3,34,nightly,1,False,34,entire_home,1,4.5,False,0.9
+14043628,3.0,3,3,False,South Kuta,,-8.658985531,115.1476726,0.8,"Luxury Modern Villa in Hip Berawa, Canggu",Canggu,False,6,204,nightly,11,False,43,entire_home,1,4.5,True,1.0
+15917880,4.0,4,4,False,Kuta,,-8.689272681,115.1616765,1.0,4BR Villa - Rice field view in Seminyak,Seminyak,False,8,411,nightly,11,False,1,entire_home,1,,True,0.95
+10478843,2.0,2,3,False,Kuta,"en,id",-8.701654,115.171562,1.0,Fantastic Location in Legian Quiet and Easy Living,Legian,False,4,225,nightly,11,False,0,entire_home,1,,True,0.9
+22519520,4.5,4,6,False,Nusa Lembonga,"en,id,ja",-8.678865038,115.4474169,1.0,"Villa KORI Private, Nusa Lembongan - 4 bedroom",Nusa Lembongan/Nusa Ceningan,False,12,225,nightly,11,False,1,entire_home,1,,False,1.0
+20742985,1.0,1,1,False,Kuta Utara,"en,id,ru",-8.668922647,115.1594733,0.7,Cozy Apartment Umalas,North Kuta,False,1,374,nightly,1,False,0,shared_room,1,,False,0.9
+13084526,4.0,4,4,False,Kuta Utara,,-8.661516182,115.1373679,0.7,Villa Talulas,Canggu,False,8,773,nightly,2,False,0,entire_home,1,,False,1.0
+16999851,6.5,7,7,False,Kuta Utara,"en,es,fr,id,ja,ms,zh",-8.640266494,115.1539495,0.8,-50% CANGGU 7BR VILLA | 2 POOLS UP TO 20 PAX,North Kuta,False,16,166,nightly,11,False,10,entire_home,1,4.0,False,0.9
+16443503,4.0,4,4,False,Kabupaten Badung,en,-8.79276005,115.1596815,1.0,Private villa with pool and ocean view,Jimbaran,False,8,300,nightly,11,False,0,entire_home,1,,False,1.0
+4137677,5.0,5,5,False,"Bali, Indonesia.","en,id",-8.659776723,115.1535056,1.0,"Marene Luxury 5/8 Bedroom Villa, Umalas",North Kuta,False,10,433,nightly,11,False,0,entire_home,1,,False,1.0
+873622,2.0,2,3,False,Seminyak Kuta,en,-8.690136923,115.1645822,1.0,Beautiful Bali Ginger Villa Private Pool Seminyak,Seminyak,False,6,246,nightly,11,False,6,entire_home,1,4.0,False,0.9
+9453476,4.0,4,4,False,Kuta Utara,"en,fr,id",-8.671229,115.152634,1.0,Villa Mikado 4bd Seminyak,North Kuta,False,8,299,nightly,2,False,0,entire_home,1,,True,1.0
+22364757,2.0,2,4,False,Bali,,-8.685155375,115.2621563,1.0,15A KEJORA BEACHFRONT VILLA,Sanur,False,4,258,nightly,1,False,0,entire_home,1,,False,1.0
+21613433,2.0,2,2,False,Kuta,,-8.692701296,115.1762286,0.85,2 BDR Tropical Villa with Pool in Seminyak,Seminyak,False,4,144,nightly,11,False,8,entire_home,1,5.0,False,0.95
+17112184,2.5,3,3,False,Kuta Utara,,-8.788216,115.189606,0.9,Amazing 3 BR Villa Budget at Jimbaran,Jimbaran,False,7,88,nightly,11,False,1,entire_home,1,,False,0.95
+2560400,2.0,2,4,False,Denpasar,,-8.689863144,115.1682625,0.85,Seminyak Seasalt Hibiscus villa 2 bedrooms w/ pool,Seminyak,False,6,94,nightly,11,False,23,entire_home,1,4.5,False,1.0
+5513594,4.0,3,3,False,Denpasar,,-8.700389501,115.2506185,0.85,Tropical Villa close to Sanur Beach,Sanur,False,6,179,nightly,11,False,0,entire_home,1,,False,1.0
+300612,,3,1,False,Candi Dasa,,-8.507058445,115.562217,0.56,Panorama Apartment ,Bali,True,6,198,nightly,1,False,0,entire_home,1,,False,0.97
+22251832,3.5,3,3,False,Denpasar Selatan,"en,es,id,it,pt",-8.69447004,115.2568645,0.95,BINTANG BARU PRIVATE VILLA SANUR,Sanur,False,7,82,nightly,11,False,0,entire_home,1,,False,0.97
+2971726,2.0,1,3,False,North Kuta,"en,fr,id",-8.679668457,115.1592416,1.0,"Villa Amala - 3 Bed, 24hr Security, Butler Service",Seminyak,False,6,375,nightly,11,False,3,private_room,1,5.0,False,1.0
+21031194,3.0,6,6,False,Kuta Selatan,"en,es,id,ja,pt,zh",-8.816575783,115.109047,1.0,Tropical Tranquil Eco Villa in Surfing Village,South Kuta/Bukit Peninsula,False,12,258,nightly,11,False,0,entire_home,1,,False,1.0
+13271228,3.0,3,3,False,Badung Regency,"en,th",-8.694640907,115.167989,1.0,Seminyak 3BR Villa!,Seminyak,False,6,374,nightly,11,False,0,entire_home,1,,False,1.0
+1752373,4.0,4,4,False,Seminyak Oberoi,"en,fr,id",-8.687557,115.16272,1.0,#D15 Oberoi 5mn walk Central Seminyak villa,Seminyak,False,10,222,nightly,11,False,17,entire_home,1,4.5,False,1.0
+19984809,3.0,3,5,False,Jimbaran,,-8.785116089,115.1637635,1.0,Full Moon Jimbaran Beach Villa,Jimbaran,False,7,299,nightly,11,False,4,entire_home,1,5.0,False,1.0
+5225562,1.5,1,1,False,Nusapenida,,-8.671249878,115.4494815,0.9,"Clean Room with swimming pool,nyoman Guest house 2",Nusa Lembongan/Nusa Ceningan,False,2,19,nightly,3,False,10,private_room,1,4.5,False,0.95
+21599510,3.0,3,4,False,Seminyak,"en,fr,id,tl,zh",-8.684175631,115.1554093,1.0,Traditional touch urban Villa Kalimaya IV - an elite haven 3BR in Seminyak,Seminyak,False,6,589,nightly,11,False,0,entire_home,1,,False,1.0
+22459999,1.0,1,1,False,Kuta,"en,id",-8.764150425,115.1728636,0.83,Rimala  Low-budget beachfront apartments,Jimbaran,False,2,16,nightly,1,False,0,private_room,1,,False,0.93
+4747704,3.0,4,2,False,Karangasem,"en,id",-8.344502203,115.6740184,1.0,Fishermen's Guesthouse,Amed,False,8,48,nightly,40,False,2,private_room,1,,False,1.0
+4896698,2.0,2,2,True,Kuta,"en,fr",-8.703801934,115.1728136,0.75,"Luxury private 2 bdr villa, pool",Legian,False,4,177,nightly,11,False,23,entire_home,1,5.0,False,0.95
+22232235,6.0,6,6,False,Kuta,"en,id",-8.683911528,115.1637951,1.0,"6 BR VILLA SIDE BY SIDE, CENTRAL SEMINYAK",Seminyak,False,12,464,nightly,11,False,0,entire_home,1,,False,1.0
+19402519,1.0,1,1,False,Kecamatan Buleleng,"en,id,nl",-8.162358612,115.02414,0.8,"Lovinalife, Stylist 10 rooms butique hotel",Lovina,False,2,33,nightly,43,False,44,private_room,1,5.0,True,0.9
+788359,1.0,1,1,False,North Kuta,,-8.648355515,115.1384569,1.0,chateau in bali 20min walk to beach,Canggu,False,2,46,nightly,11,False,36,private_room,1,4.5,False,1.0
+21167023,1.0,1,1,False,Kuta Utara,,-8.668775281,115.146952,0.85,Luxury Romantic 1 Bedroom private villa in Canggu,Canggu,False,2,113,nightly,11,False,8,entire_home,1,5.0,False,0.9
+11766008,5.5,6,10,True,Canggu,"en,fr",-8.655967449,115.1559034,0.6,Sumptuous 6 Bedroom Colonial Sunset Villa,North Kuta,False,14,407,nightly,11,False,25,entire_home,1,5.0,True,0.75
+2171838,5.0,1,4,False,South Denpasar,,-8.842192398,115.0862737,0.99,come to my sopo village,South Kuta/Bukit Peninsula,False,1,300,nightly,1,False,0,private_room,1,,False,1.0
+8752118,5.0,5,5,False,Ubud,"en,id,zh",-8.504741487,115.2390563,1.0,Whole Private Villa for 12px @ Ubud,Ubud,False,12,1658,nightly,11,False,0,entire_home,1,,False,1.0
+23887916,2.5,2,2,False,Kuta Selatan,"en,id",-8.803228023,115.1460585,1.0,Modern house in Jimbaran near Dreamland,Jimbaran,True,4,57,nightly,2,False,0,entire_home,1,,False,0.79
+8869600,3.0,3,3,False,Ubud,,-8.4822289,115.2746788,0.8,WB Villa A true Balinese experience,Ubud,False,5,361,nightly,2,False,0,entire_home,1,,False,0.9
+12593518,3.0,3,3,False,Badung Regency,,-8.795608301,115.2121769,1.0,Nusa Dua Jacuzzi Villa (3BR),South Kuta/Bukit Peninsula,False,6,447,nightly,11,False,0,entire_home,1,,False,1.0
+19124491,1.0,1,1,False,Kuta,,-8.714847465,115.1729668,1.0,J4 Hotel Legian  | Best Hotel in Bali,Kuta Village,False,2,41,nightly,42,False,5,private_room,1,4.5,False,1.0
+4212114,3.5,3,0,False,North Kuta,"de,en,id",-8.642411576,115.1342465,0.55,Yoma Villas Bali - Villa Tambora 3 bedroom,Canggu,False,6,185,nightly,2,False,12,entire_home,1,5.0,True,0.85
+13050625,2.0,1,4,False,Denpasar,,-8.699200841,115.18643,1.0,Madu Guest House,Denpasar,False,5,62,nightly,2,False,0,private_room,1,,False,1.0
+11749479,2.0,2,2,False,Sanur,"en,ru",-8.684516096,115.2584888,1.0,Villa Divna,Sanur,False,4,216,nightly,11,False,0,entire_home,1,,False,1.0
+13455736,4.0,4,5,False,Kuta Selatan,,-8.805943663,115.1537713,1.0,4 bedroom Jimbaran Bay View Villa,South Kuta/Bukit Peninsula,False,8,321,nightly,11,False,0,entire_home,1,,False,1.0
+13192278,1.0,1,1,False,Ubud,,-8.509677404,115.2492746,1.0,Bamboo open house on Balinese compound with pool!,Ubud,False,2,72,nightly,2,False,140,entire_home,3,5.0,True,1.0
+1705332,1.0,1,1,False,Badung,"en,id,ja",-8.68410095,115.1639058,0.88,(A)Cozy1BR1BthSeminyakHiddenChalet,Seminyak,False,2,55,nightly,11,False,68,entire_home,7,4.5,False,0.88
+14284072,1.0,1,1,False,Ubud,"en,id",-8.499812689,115.2624244,0.8,River View Room in Artist Residency #1,Ubud,False,2,37,nightly,44,False,78,private_room,3,4.5,False,0.9
+20896834,3.0,2,2,True,Kuta Utara,,-8.672652948,115.1561455,0.7,Beautiful Seminyak Villa - 500m to Potato Head!!,North Kuta,False,4,215,nightly,11,False,5,entire_home,1,5.0,False,0.9
+6993431,3.0,3,3,False,Canggu,"en,id",-8.645426735,115.1565985,1.0,"Yudistira, 3 Bedroom Villa, Canggu",North Kuta,False,6,242,nightly,11,False,0,entire_home,1,,False,1.0
+20645481,2.0,2,2,False,Ubud,"en,id,ja,ms",-8.520651,115.274734,0.9,2BR Villa Eleven Padi field View,Ubud,False,4,79,nightly,11,False,4,private_room,1,5.0,False,0.95
+10953588,2.0,2,2,False,Kuta,"en,id",-8.701347805,115.168827,1.0,2bd Villa private pool Legian Seminyak beaches,Legian,False,5,72,nightly,2,False,33,entire_home,1,4.5,False,1.0
+22253267,1.0,1,1,False,Kuta Selatan,"en,nl",-8.806021,115.181114,1.0,Jimbaran Boutique luxury villa-hotel Bali Room,Jimbaran,False,2,447,nightly,43,False,0,private_room,1,,False,1.0
+22724409,1.0,1,2,False,Ubud,,-8.509439237,115.2621858,1.0,SWAN INN UBUD,Ubud,False,2,27,nightly,38,False,4,private_room,1,5.0,False,1.0
+9335163,3.0,3,3,False,Kuta Selatan,"en,es,it",-8.816501468,115.0981797,0.7,3 Bedr. Villa in Uluwatu with pool,South Kuta/Bukit Peninsula,False,6,227,nightly,11,False,0,entire_home,1,,False,0.85
+16178977,4.0,3,3,False,Kuta Utara,"cs,en",-8.648215123,115.1457437,0.9,"Incredible view, near beach, private Villa",Canggu,False,9,102,nightly,11,False,17,entire_home,1,4.0,False,0.95
+22250172,4.5,4,4,False,Sukawati,,-8.627111356,115.3019698,1.0,Luxury Beachfront 4BR Private Pool Villa Bali,Bali,False,8,800,nightly,11,False,0,entire_home,1,,False,1.0
+16318658,2.0,2,2,False,Kuta Selatan,"en,fr,id,ja,ms,pt,zh",-8.791521746,115.1294059,1.0,2BR Luxury Shipwreck Cabins in Tropical Paradise,Jimbaran,False,4,364,nightly,4,False,1,entire_home,1,,False,1.0
+21755390,2.0,1,3,False,Jimbaran,,-8.792140068,115.1264571,1.0,Beachfront Villa Balangan,Jimbaran,False,2,196,nightly,11,False,1,entire_home,1,,False,1.0
+8485708,1.5,1,2,False,Manggis,"en,ru",-8.502598224,115.5541557,0.75,Oceanside private villa with a pool,Candidasa,False,3,91,nightly,2,False,24,entire_home,1,5.0,False,0.9
+15694815,1.0,1,1,False,South Kuta,,-8.792078,115.125076,1.0,Family room Unique place dua puluh empa,Jimbaran,False,4,95,nightly,11,False,2,private_room,1,,False,1.0
+15572468,5.0,4,5,False,Kuta,en,-8.663198012,115.1419437,1.0,4BDR Luxury Near Berawa Beach,Canggu,False,8,401,nightly,11,False,1,entire_home,1,,False,1.0
+4441334,4.0,3,0,False,Seminyak ,,-8.684602193,115.1594919,0.85,A Perfect 3BdRm in Seminyak's Heart,Seminyak,False,6,258,nightly,11,False,36,entire_home,1,5.0,True,1.0
+22711096,3.0,3,3,False,North Kuta,"en,id,ms",-8.663842829,115.1470088,1.0,The BC-lub R Canggu 3 Bedrooms private villa,Canggu,False,6,262,nightly,11,False,0,entire_home,1,,False,1.0
+4466193,4.0,5,6,False,Manggis,"en,fr",-8.505053106,115.5457971,1.0,VILLA BLANCA   CANDIDASA,Candidasa,False,10,536,nightly,2,False,11,entire_home,1,5.0,False,1.0
+19215448,3.0,3,3,False,Kuta Utara,"en,id,ja",-8.652041998,115.1375332,1.0,Tropical Riverside Villa in Central Canggu,Canggu,False,6,402,nightly,11,False,0,entire_home,1,,False,1.0
+10368024,3.0,3,3,False,Kuta,,-8.701489367,115.1720688,1.0,"3 Bedrooms Villas,Legian,Kuta ,Bali",Legian,False,6,206,nightly,11,False,0,entire_home,1,,False,0.85
+2497707,1.0,1,1,False,Ubud,"en,id",-8.525642659,115.2538918,0.85,Private river valley suite - Nakula,Ubud,False,2,249,nightly,11,False,21,private_room,1,5.0,False,0.9
+8233402,2.0,2,2,False,Ubud,"en,id",-8.46934985,115.2717902,1.0,Luxury Two-Bedroom Villa with Views & Private Pool,Ubud,False,4,124,nightly,11,False,99,entire_home,1,5.0,True,0.93
+24138431,1.0,1,1,False,Kintamani,id,-8.250148003,115.4010067,0.6,Honeymoon Pool Villa,Kintamani,True,2,374,nightly,43,False,0,private_room,1,,False,0.6
+23887751,1.0,1,1,False,Kuta Utara,"en,id,ja",-8.654205593,115.1325486,1.0,Tranquil Wooden Chamber Close to Canggu Beach #D1,Canggu,True,2,45,nightly,4,False,0,private_room,1,,False,1.0
+20594398,1.0,1,1,False,Banjar,"en,fr",-8.268286285,115.0875589,0.8,Balinese nature !,Bali,False,2,41,nightly,3,False,0,private_room,1,,False,0.9
+1903140,5.5,6,13,False,Kuta,,-8.688550241,115.1647613,1.0,"Spacious 4,5 or 6 bed Villa Bali funk",Seminyak,False,12,600,nightly,2,False,21,entire_home,1,4.5,False,1.0
+16988774,1.5,3,3,False,"Bali, ID","en,id",-8.164159355,115.0290864,0.8,CASA YARA private villa (3 Bedroom+pool)  Lovina,Lovina,False,5,48,nightly,11,False,30,entire_home,1,4.5,False,0.9
+18469329,3.0,3,3,False,Kuta,"en,id,ru",-8.691489596,115.167662,0.85,"3Bedrooms Cozy Villa, balinese bamboo style PROMO!",Seminyak,False,7,73,nightly,11,False,38,entire_home,1,4.5,True,0.9
+13962793,1.0,2,2,False,Ubud,"en,id",-8.501844374,115.2681628,0.8,Pondok Prapen -Ubud Center Private Pool Villa,Ubud,False,3,78,nightly,11,False,117,entire_home,1,5.0,True,0.9
+21927891,10.0,12,16,False,Kediri,,-8.625323434,115.0917541,1.0,Luxury Oceanfront Estate,Bali,False,16,7480,nightly,11,False,1,entire_home,1,,False,0.79
+21030389,4.0,4,6,False,Kuta Utara,"en,fr,id",-8.657936776,115.1434356,0.8,Hidden Private Villa 4Br Berawa,Canggu,False,10,227,nightly,11,False,0,entire_home,1,,False,1.0
+21568899,1.0,1,1,False,Ubud,,-8.49845,115.269264,0.85,"SPECIAL! New ensuite, pool, breakfast, Ubud",Ubud,False,2,26,nightly,3,False,21,private_room,1,5.0,True,0.93
+16885463,4.0,4,7,False,Kuta Selatan,"en,id,ja",-8.838525142,115.1674202,0.85,Relaxing Tropical Art Mansion Overlooking Ocean,South Kuta/Bukit Peninsula,False,10,309,nightly,11,False,4,entire_home,1,4.0,False,0.9
+677680,3.5,3,4,False,North Kuta,"en,fr",-8.688570336,115.1614531,1.0,VILLA OCEANE 3 BR WITH POOL 10 M WALK BEACH,Seminyak,False,7,227,nightly,11,False,50,entire_home,1,5.0,False,0.95
+16086974,3.0,3,3,False,Seminyak ,"en,id,ms",-8.69861019,115.1725132,0.9,Villa Bintang Baru (Three Bedroom Villa with Pool),Legian,False,6,134,nightly,11,False,30,entire_home,1,5.0,False,1.0
+17015850,1.0,1,1,False,Kuta,"en,id",-8.690496,115.170944,1.0,Hidden Gem in Seminyak Center,Seminyak,False,2,45,nightly,42,False,2,private_room,1,,False,0.86
+6615698,4.0,4,5,False,Lovina,,-8.182905409,114.9541892,0.85,Villa Kembar,Bali,False,10,417,nightly,11,False,63,entire_home,1,5.0,True,1.0
+2213036,3.0,3,3,False,Seminyak ,,-8.688534676,115.1641887,0.8,"""VILLA BACI""  #1 Seminyak Bali",Seminyak,False,5,149,nightly,2,False,16,entire_home,1,4.5,False,0.9
+1968146,3.0,3,3,False,Kuta Utara,"cs,de,en,id",-8.651164351,115.1360455,1.0,Villa Divinka *Spacious *Comfy *Trendy,Canggu,False,8,139,nightly,11,False,140,entire_home,1,4.5,True,1.0
+24088056,3.5,3,3,False,Kuta Selatan,"en,id",-8.767430022,115.2163433,1.0,"Pondok Indah Villa, Nusa Dua Bali",South Kuta/Bukit Peninsula,True,9,149,nightly,11,False,0,entire_home,1,,False,1.0
+13849196,1.0,1,1,False,Kabupaten Badung,,-8.686776732,115.1640544,0.6,Bedplus Backpacker Seminyak,Seminyak,False,1,10,nightly,9,False,0,shared_room,1,,False,1.0
+22216286,5.5,5,5,False,North Kuta,,-8.657094028,115.1571554,1.0,Luxury 5BR Private Pool Villa Umalas Bali,North Kuta,False,10,345,nightly,11,False,0,entire_home,1,,False,1.0
+12255133,1.0,1,1,False,Seminyak,,-8.692080431,115.1675988,0.9,Boutique Bed& Breakfast in Seminyak,Seminyak,False,2,34,nightly,3,False,86,private_room,5,4.5,False,0.9
+5653288,1.0,1,1,False,,"en,id",-8.536245183,115.263565,1.0,Sankara Ubud Resort,Ubud,False,2,179,nightly,11,False,0,entire_home,1,,False,0.89
+13506071,1.0,1,1,False,Mushroom Bay Beach,,-8.682994249,115.43558,0.9,Suba Deluxe Room with AC,Nusa Lembongan/Nusa Ceningan,False,1,16,nightly,38,False,28,private_room,1,4.5,False,0.95
+22234882,1.0,1,1,False,Kuta Utara,,-8.652349307,115.1468457,0.85,"""Private Room with Garden View "" Bali Little Town",Canggu,False,2,15,nightly,39,False,12,private_room,1,4.5,False,0.9
+15849661,6.0,6,6,False,Ubud,"en,id",-8.493880825,115.253419,0.8,Anom Cottages~Group 6BR Pool Villa~3mnt Ubud Cntr,Ubud,False,12,270,nightly,11,False,0,entire_home,1,,False,0.9
+16315251,2.0,2,2,False,Kuta Utara,,-8.653919968,115.144511,0.95,Orange villa in Berawa,Canggu,False,4,54,nightly,2,False,22,entire_home,1,4.5,False,1.0
+13115618,1.0,1,1,False,Kecamatan Buleleng,,-8.160640856,115.0317282,1.0,The Master Bedroom in our 5 Star Luxury Villa.,Lovina,False,2,41,nightly,3,False,26,private_room,1,5.0,False,1.0
+719435,3.0,3,5,False,Kuta,"en,fr,id",-8.638568338,115.145574,0.68,Private 3 bedroom pool villa Canggu,Canggu,False,6,201,nightly,11,False,0,entire_home,1,,False,0.88
+13301282,3.0,2,2,False,Ubud,"en,id",-8.477149922,115.2454329,0.8,Villa Puri Bayu - Palace of the Wind,Ubud,False,4,386,nightly,11,False,11,entire_home,1,5.0,True,0.85
+21740603,4.5,5,5,False,Kuta Selatan,,-8.815008436,115.149056,0.65,5bedroom villa ungasan with jungle and sea view,South Kuta/Bukit Peninsula,False,10,185,nightly,11,False,0,entire_home,1,,True,1.0
+17033354,1.0,1,1,False,Nusapenida,,-8.673209,115.449249,0.9,D&B Bungalow Standart Room 1,Nusa Lembongan/Nusa Ceningan,False,2,27,nightly,44,False,3,private_room,1,5.0,False,0.95
+21756698,1.0,1,1,False,,,-8.673818598,115.173161,1.0,Luxury One Bedroom Private Pool Villa,North Kuta,False,2,244,nightly,11,False,1,entire_home,1,,False,1.0
+21599560,1.0,1,1,False,Seminyak,"en,fr,id,tl,zh",-8.679268159,115.1612261,1.0,Designer chic urban The Layar - Villa 3B  1BR in Seminyak,Seminyak,False,2,367,nightly,11,False,0,entire_home,1,,False,1.0
+14171741,4.0,4,4,False,Kuta Utara,"en,id",-8.677303398,115.1564271,1.0,"Stella, luxury 4 Bed Villa, A/C interior, Seminyak",Seminyak,False,8,251,nightly,11,False,6,entire_home,1,5.0,False,1.0
+13807697,2.5,2,2,False,Kuta Utara,,-8.678390552,115.160052,0.9,"18min walk to the beach, 2BR Villa3 Seminya/Oberoi",Seminyak,False,4,118,nightly,11,False,15,entire_home,1,5.0,False,1.0
+24013089,1.0,1,1,False,Kuta Selatan,"en,id",-8.787695433,115.2009438,1.0,Deluxe Villa with Private Pool at Jimbaran,South Kuta/Bukit Peninsula,True,2,118,nightly,11,False,0,entire_home,1,,False,0.98
+12315205,2.0,4,4,False,Kuta,"en,fr,id",-8.696104619,115.1637337,0.75,Villa JUPITER 4 Bedrooms + pool close to Beach,Seminyak,False,7,60,nightly,11,False,41,entire_home,1,4.5,False,0.95
+14969176,3.0,4,4,False,Badung,"de,en,id",-8.670987794,115.1432975,0.75,4 BR Oceanfront Villa @ Seminyak,Canggu,False,8,917,nightly,11,False,0,entire_home,1,,False,0.9
+14247697,3.0,3,3,False,Seminyak,,-8.690125237,115.1734592,1.0,☆ Lost In Balinese Paradise 3 BDR ☆,Seminyak,False,6,284,nightly,11,False,0,entire_home,1,,True,1.0
+20961853,2.0,2,0,False,Kuta Utara,en,-8.683289088,115.1592739,0.61,Villa Vayu - two bedroom luxury Villa,Seminyak,False,4,111,nightly,11,False,13,entire_home,1,5.0,True,0.9
+6603251,1.0,1,1,False,Ubud,,-8.500922,115.280914,1.0,TENT OGOH-OGOH : Deep in the Nature,Ubud,False,2,285,nightly,34,False,0,private_room,1,,False,0.66
+19491750,6.0,6,7,False,Kuta Utara,"en,id",-8.652981,115.154907,1.0,"Prestigious 6 BR, Bumbak",North Kuta,False,12,1093,nightly,43,False,0,private_room,1,,False,1.0
+19851483,1.0,1,2,False,Nusa Lembongan,,-8.666528463,115.450284,0.9,Modern Bungalow with large swimming pool-Central 4,Nusa Lembongan/Nusa Ceningan,False,3,41,nightly,38,False,5,private_room,1,4.5,False,0.95
+21586079,3.0,3,3,False,Denpasar Selatan,,-8.698004686,115.2602723,0.75,Villa Kawan Sanur,Sanur,False,8,195,nightly,11,False,1,entire_home,1,,False,1.0
+257212,4.0,4,4,False,Tegallalang,"en,id",-8.448105026,115.2443909,0.85,Villa Bayad 4 bedroom,Bali,False,8,853,nightly,11,False,0,entire_home,1,,False,0.9
+18009623,1.0,1,1,False,Lembongan,"en,id,it",-8.684795794,115.4323821,1.0,Isola D'oro Villas Lembongan 3,Nusa Lembongan/Nusa Ceningan,False,2,34,nightly,3,False,1,private_room,1,,True,1.0
+22154604,3.0,3,4,False,Kecamatan Buleleng,,-8.170726908,115.0349126,1.0,Villa Sartori,Bali,False,6,112,nightly,11,False,0,entire_home,1,,False,1.0
+13662222,1.0,1,2,False,South Kuta,"en,id",-8.784920621,115.1962644,1.0,Vidi Boutique Hotel,Jimbaran,False,3,57,nightly,1,False,1,private_room,1,,False,1.0
+10140199,3.0,3,4,False,North Kuta,,-8.653940689,115.1442943,0.7,Quaint lux 3bd ricefield view near Finns Canggu,Canggu,False,6,155,nightly,2,False,52,entire_home,1,5.0,True,0.9
+23714689,2.5,2,2,False,Kuta,,-8.685747783,115.1591858,0.75,A conpy and luxury house in Seminyak,Seminyak,True,4,277,nightly,11,False,0,private_room,1,,False,1.0
+19416362,2.0,2,3,False,Denpasar Selatan,,-8.690152582,115.2593533,1.0,"""Pungutan House"" Villa 3",Sanur,False,4,98,nightly,11,False,0,entire_home,1,,True,1.0
+18721582,3.0,3,6,False,Kuta Utara,"de,en,id,it,ja",-8.681720375,115.1632581,1.0,"SEMINYAK 150m to Eat St. ""Spotless, 10/10!""",Seminyak,False,9,229,nightly,11,False,9,entire_home,1,5.0,True,1.0
+16641130,3.0,3,3,False,Badung,,-8.652872325,115.1572456,1.0,"Spacious, secure and quiet villa - 3 bedroom",North Kuta,False,6,187,nightly,11,False,0,entire_home,1,,False,1.0
+7039939,3.0,3,3,False,Umalas / Seminyak,"de,en",-8.666854146,115.1512547,0.85,Villa Bliss 3 - Free membership to Finns Club!,North Kuta,False,6,232,nightly,11,False,1,entire_home,1,,False,0.9
+22160442,2.5,2,2,False,Kuta Utara,"en,id",-8.648917385,115.1667485,0.8,2 Bedroom Private Pool villas near Canggu,North Kuta,False,4,55,nightly,11,False,12,entire_home,3,4.5,False,1.0
+15904691,5.5,5,5,False,Kuta Selatan,,-8.815029203,115.1743672,1.0,The Legend Villa Ocean View 5Bedrooms,South Kuta/Bukit Peninsula,False,10,361,nightly,11,False,0,entire_home,1,,False,1.0
+15669630,1.0,1,2,False,Kuta Selatan,,-8.791839,115.125778,1.0,*AMAZING* Bungalow empat on the cliff,Jimbaran,False,3,88,nightly,24,False,8,entire_home,1,4.5,False,1.0
+6349847,1.0,1,1,False,Ubud,en,-8.455277,115.262291,0.8,Villa Akasha - Guest Suite @ NewEarth Haven,Bali,False,2,124,nightly,53,False,12,entire_home,1,5.0,False,0.9
+14340788,1.0,1,1,False,Nusapenida,,-8.683050337,115.5162549,0.85,"Villa Green House , Nusa Penida",Nusa Penida,False,2,34,nightly,3,False,0,private_room,1,,False,0.9
+10437330,1.0,1,1,False,Nusapenida,"en,id,ms",-8.692404426,115.4506565,1.0,best sunrise in Lembongan Island,Nusa Lembongan/Nusa Ceningan,False,2,37,nightly,40,False,33,private_room,1,4.5,False,1.0
+21155391,1.0,1,1,False,Kuta Utara,"en,id",-8.653551626,115.1488511,0.9,SPACIOUS bedroom + shared swimming pool in Canggu,Canggu,False,2,27,nightly,40,False,17,private_room,5,5.0,True,1.0
+23987840,2.5,2,3,False,Kuta,,-8.699921632,115.1747484,1.0,TWO BEDROOM SUITE,Legian,True,4,82,nightly,43,False,0,private_room,1,,False,1.0
+1130729,1.0,1,1,False,Kuta,,-8.689173135,115.1718134,0.9,"1BR Private villa seminyak,20mint walk 2 the beach",Seminyak,False,2,93,nightly,11,False,91,entire_home,1,4.5,False,1.0
+1694542,1.0,1,1,False,Denpasar,"en,id",-8.70984946,115.2510309,0.75,LITTLE TREE SANUR (F),Sanur,False,2,36,nightly,38,False,141,private_room,1,4.5,False,0.9
+19357014,3.0,3,4,False,Kuta Selatan,,-8.826249166,115.2106965,1.0,Villa Farsight Nusa Dua,South Kuta/Bukit Peninsula,False,7,199,nightly,11,False,2,entire_home,1,,False,1.0
+21772598,1.0,1,1,False,Ubud,,-8.501302548,115.2529248,0.9,Idyllic Rumah Manis Walking Distance From Ubud,Ubud,False,2,30,nightly,40,False,8,entire_home,1,5.0,False,0.95
+19438562,3.0,2,2,False,Kuta Utara,"en,fr,id",-8.644728771,115.1374948,0.85,Villa Seni Canggu 2 Bedrooms Pool & Lush Garden,Canggu,False,4,428,nightly,11,False,1,entire_home,1,,False,0.9
+20886403,2.0,2,2,False,Abang,"en,id",-8.331682951,115.6370509,1.0,Ulam Bali Villa,Amed,False,4,77,nightly,11,False,0,entire_home,1,,False,1.0
+23661968,1.0,2,1,False,Kecamatan Klungkung,,-8.772853518,115.5380684,0.51,Yoga's House,Nusa Penida,True,4,16,nightly,44,False,0,private_room,1,,False,0.79
+19721914,8.5,8,9,False,Kabupaten Badung,"en,id",-8.673628,115.158081,1.0,"Kademan, 8 BR Lux Seminyak Center",North Kuta,False,16,1591,nightly,11,False,0,entire_home,1,,False,1.0
+21351863,3.0,3,3,False,Seminyak,,-8.692787,115.171738,0.9,Sweet Champagne Villa 3 Bedroom 5 min from Beach!,Seminyak,False,6,153,nightly,11,False,0,entire_home,1,,True,0.95
+21236561,4.0,4,5,False,Kuta Utara,,-8.68081,115.162659,0.8,4BR luxury pool villa in prime Seminyak,Seminyak,False,8,393,nightly,11,False,4,entire_home,1,5.0,False,0.85
+8104935,5.0,5,5,False,Kuta Selatan,,-8.835705915,115.164713,1.0,Luxury Villa Alea 5 BR Big Pool Ungasan Uluwatu,South Kuta/Bukit Peninsula,False,9,449,nightly,11,False,1,entire_home,1,,True,1.0
+15105841,1.0,1,1,False,Kuta,"en,th",-8.720069352,115.171115,1.0,Winning garden room in Badung area,Kuta Village,False,2,85,nightly,1,False,0,entire_home,1,,False,1.0
+16383492,1.0,2,1,False,Buleleng Regency,"en,id",-8.15195558,115.0332309,0.9,Beachouse Lumbung Three,Lovina,False,2,41,nightly,2,False,5,private_room,1,4.5,False,0.95
+7875655,2.0,1,2,False,Denpasar TImur,"en,id",-8.667747652,115.2595899,1.0,Jay 2 BRV Sekar Sari,Denpasar,False,4,87,nightly,11,False,0,private_room,1,,False,1.0
+13177020,1.0,1,3,False,Karangasem Regency,,-8.365149298,115.6998729,1.0,Ekapurnama Family House,Amed,False,4,90,nightly,2,False,4,entire_home,1,5.0,False,1.0
+16800092,3.0,5,6,False,Dalung,"en,id",-8.618215318,115.1759963,1.0,Charming balinese local house,North Kuta,False,12,206,nightly,2,False,0,entire_home,1,,False,1.0
+510644,2.5,2,3,False,Sanur,,-8.685384,115.252708,0.7,"Tropical Oasis, 2 beds in Sanur",Sanur,False,5,139,nightly,11,False,2,entire_home,1,,True,0.95
+19042936,4.0,4,4,False,Kuta Selatan,,-8.806888167,115.1503364,0.85,Luxury 4BR Bali Style Villa with Pool,South Kuta/Bukit Peninsula,False,8,294,nightly,43,False,0,private_room,1,,False,0.93
+2374937,4.0,4,8,False,Bali,,-8.692728402,115.1665493,1.0,Villa Jumah Traditional Bali Home,Seminyak,False,8,592,nightly,11,False,1,entire_home,1,,False,1.0
+10146415,1.0,1,1,False,kuta,,-8.735835975,115.1665528,1.0,"EDEN Condotel 4*, Kuta Bali",Kuta Village,False,2,105,nightly,1,False,0,private_room,1,,False,1.0
+4888158,7.0,7,7,False,Kuta,"en,id",-8.645779442,115.1662144,0.85,Villa Tirtadari 7 BR family garden estate,North Kuta,False,16,721,nightly,11,False,0,entire_home,1,,False,1.0
+23402394,3.0,3,3,False,Kuta Selatan,"en,id",-8.775686,115.172546,0.85,Agung Villa Jimbaran,Jimbaran,False,6,112,nightly,11,False,3,entire_home,1,3.5,False,0.95
+11842926,4.5,5,4,False,Kuta Selatan,,-8.799510371,115.1326456,0.7,Balangan Sari Villa,Jimbaran,False,10,402,nightly,11,False,0,entire_home,1,,False,0.85
+12814856,3.0,3,3,False,Denpasar Selatan,,-8.700089534,115.2551189,1.0,Beautiful 3 bed villa in Sanur,Sanur,False,6,161,nightly,11,False,0,entire_home,1,,False,1.0
+13868359,1.0,1,1,False,Kuta,"en,id",-8.734260735,115.1696738,0.8,Available room,Kuta Village,False,2,10,nightly,1,False,43,private_room,1,4.0,False,0.9
+6494449,2.0,1,1,False,South Kuta,"en,es,fr,id,it,pt",-8.814719626,115.1052949,0.65,TORAJA BAMBU 2 PADANGPADANG SEAVIEW,South Kuta/Bukit Peninsula,False,2,81,nightly,43,False,97,private_room,1,4.5,False,0.9
+19685026,2.0,1,1,False,Kuta Utara,,-8.639063209,115.1470491,0.8,"Salty Shaka's Surfstay, Canggu",Canggu,False,2,15,nightly,40,False,36,private_room,1,5.0,True,0.9
+3452441,2.0,2,2,False,Kuta,"en,fr,nl",-8.684575736,115.1722722,1.0,Villa Dharma 2 bedrooms in Seminyak,Seminyak,False,4,159,nightly,11,False,81,entire_home,1,4.5,False,1.0
+908665,4.0,4,8,False,Seminyak,,-8.65465163,115.1525229,0.8,4 Bedroom Deluxe Seminyak Family Villa,North Kuta,False,12,246,nightly,11,False,3,entire_home,1,4.5,False,0.9
+5797350,1.0,1,1,False,North Kuta,"en,id",-8.683466,115.15567,1.0,Walk To Beach - Romantic 1bdr Villa,Seminyak,False,2,260,nightly,11,False,5,entire_home,1,4.5,True,0.9
+7570354,1.0,0,1,False,Seminyak,en,-8.682286945,115.1545765,0.9,Studio H (Beachside) By Heru - Central Seminyak,Seminyak,False,2,18,nightly,1,False,150,entire_home,1,5.0,True,1.0
+13734846,6.0,6,0,False,Kuta,"en,id",-8.687951,115.157845,1.0,Amazing 6 BR Oberoi-Seminyak,Seminyak,False,12,1161,nightly,43,False,2,private_room,1,,False,1.0
+23469946,1.0,1,1,False,Kuta Utara,,-8.67304731,115.1521901,0.55,Studio for rent in seminyak,North Kuta,True,1,10,nightly,1,False,1,entire_home,1,,False,0.95
+22403061,1.0,1,1,False,Kuta,,-8.736500774,115.1663426,1.0,1BR private pool @kartika plaza,Kuta Village,False,2,112,nightly,11,False,0,private_room,1,,False,0.95
+945876,4.0,3,3,True,Kuta,"en,es,id,ja,pt,zh",-8.835035406,115.2056153,1.0,Beachfront villa with Ocean Views & Private Beach,South Kuta/Bukit Peninsula,False,8,364,nightly,11,False,82,entire_home,1,5.0,False,0.9
+15437446,5.0,5,5,False,Umalas,,-8.668909777,115.1617318,0.85,Villa UMARIK Umalas,North Kuta,False,14,378,nightly,11,False,0,entire_home,1,,False,1.0
+23640696,1.0,1,1,False,Kuta,"en,id,ms",-8.705984183,115.1704344,1.0,DELUXE ROOM GUEST ROOM 1 KING OR 2 TWIN/SINGLE BED,Legian,True,2,277,nightly,3,False,0,private_room,1,,False,1.0
+18417475,3.0,4,4,False,South Kuta,"en,es,fr,id",-8.691788336,115.1644764,1.0,Modern Style 4bdrs Villa In Seminyak - Villa Putih,Seminyak,False,9,369,nightly,11,False,0,entire_home,1,,True,1.0
+1832742,5.0,5,5,False,Nusa Lembongan,"en,fr",-8.673754207,115.4477081,0.9,Lembongan Ocean Front Beach House Up To 10 Guests!,Nusa Lembongan/Nusa Ceningan,False,10,173,nightly,11,False,55,entire_home,1,4.5,False,0.95
+757998,1.0,1,4,False,Ubud,,-8.486282,115.276474,1.0,"Organic cottage,heavenly balcony",Ubud,False,4,36,nightly,23,False,209,entire_home,1,4.5,False,1.0
+6228405,2.0,3,3,False,Seminyak,en,-8.694026255,115.1664191,1.0,Gorgeous 3 bedroom Seminyak Center,Seminyak,False,8,118,nightly,11,False,28,entire_home,1,4.5,False,1.0
+16072915,4.0,5,5,False,Kuta,"en,id",-8.686118076,115.1662557,1.0,PROMO!!5BR Pool w/Jacuzzi in the heart of Seminyak,Seminyak,False,10,309,nightly,11,False,4,entire_home,1,4.5,False,1.0
